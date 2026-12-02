@@ -2,7 +2,7 @@
   "name": "learn-octop-site",
   "private": true,
   "version": "1.0.0",
-  "description": "Online book for Learn Octop (VitePress)",
+  "description": "Learn Octop: a 16-chapter teardown of Octop (VitePress)",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",

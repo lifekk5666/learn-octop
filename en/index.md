@@ -3,11 +3,8 @@ layout: home
 
 hero:
   name: Learn Octop
-  text: A 16-chapter teardown of a real multi-user AI agent platform
+  text: A 16-chapter teardown of Octop, a real multi-user AI agent platform
   tagline: "Every chapter: a mental model → a runnable mini implementation → a walk through the real production codebase. Experts · teams · IM channels · knowledge base · memory · cron · security."
-  image:
-    src: /assets/ch02-agent-loop-v2.svg
-    alt: The agent loop where everything starts
   actions:
     - theme: brand
       text: Repository (中文正文)

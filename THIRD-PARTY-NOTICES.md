@@ -33,5 +33,3 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-「Octop」「腾讯云」「Tencent Cloud」等名称与商标归其各自权利人所有。本书为非官方社区教程，
-与腾讯及 Octop 官方无隶属关系。

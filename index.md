@@ -3,11 +3,8 @@ layout: home
 
 hero:
   name: Learn Octop
-  text: 一个真实多用户 AI Agent 平台的 16 章解剖课
+  text: 拆解开源多用户 AI Agent 平台 Octop 的 16 章解剖课
   tagline: 每章：一个心智模型 → 一段可运行迷你代码 → 一次真实源码对照。专家 · 专家团 · 通道 · 知识库 · 记忆 · 定时任务 · 安全。
-  image:
-    src: /assets/ch02-agent-loop-v2.svg
-    alt: Agent 循环——一切能力的起点
   actions:
     - theme: brand
       text: 从第 1 章开始

@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="assets/ch02-agent-loop-v2.svg" alt="Learn Octop hero: the agent loop where everything starts" width="860">
-</p>
-
 <h1 align="center">Learn Octop</h1>
 
 <p align="center">
-  <strong>A 16-chapter teardown of a real multi-user AI agent platform.</strong><br>
+  <strong>A 16-chapter teardown of Octop, a real multi-user AI agent platform.</strong><br>
   Every chapter: a mental model → a runnable mini implementation → a walk through the real production codebase.<br>
   Not just "how to build an agent" — but how to build a <em>platform</em>:<br>
   experts · expert teams · IM channels · knowledge base · memory · cron · security.
@@ -115,16 +111,13 @@ any size are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License & credits
 
-- Prose, diagrams and README copy: **CC BY-NC-SA 4.0** (non-commercial; share alike with attribution)
+- Prose, diagrams and README copy: **CC BY-NC-SA 4.0**
 - Code snippets and `tools/`: **MIT**
 
 This book is a study of [TencentCloud/Octop](https://github.com/TencentCloud/Octop); the upstream
 platform and its contributors built the very city being dissected. Upstream Octop is **MIT**-licensed;
 the console screenshots in this repo are taken from its public README and used under that license
 (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
-
-This book is an **unofficial community tutorial**. It is not affiliated with Tencent or the Octop
-project; the "Octop" and "Tencent Cloud" names and marks belong to their respective owners.
 
 ---
 

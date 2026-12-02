@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="assets/ch02-agent-loop-v2.svg" alt="Learn Octop 主视觉：Agent 循环——一切能力的起点" width="860">
-</p>
-
 <h1 align="center">Learn Octop</h1>
 
 <p align="center">
-  <strong>一个真实多用户 AI Agent 平台的 16 章解剖课。</strong><br>
+  <strong>拆解开源多用户 AI Agent 平台 Octop 的 16 章解剖课。</strong><br>
   每章：一个心智模型 → 一段可运行迷你代码 → 一次真实源码对照。<br>
   不只教 Agent 怎么写，更教一个多用户平台怎么造：<br>
   专家 · 专家团 · 通道 · 知识库 · 记忆 · 定时任务 · 安全。
@@ -109,15 +105,12 @@ python chapters/ch02-agent-loop/code/ch02_agent_loop.py
 
 ## 许可与致谢
 
-- 正文、配图与 README 文案：**CC BY-NC-SA 4.0**（禁止商用，转载/翻译请署名并以相同方式共享）
+- 正文、配图与 README 文案：**CC BY-NC-SA 4.0**
 - 代码片段与 `tools/` 脚本：**MIT**
 
 这本书是对 [TencentCloud/Octop](https://github.com/TencentCloud/Octop) 的学习拆解；
 上游平台及其贡献者创造了被解剖的这座城。上游 Octop 采用 **MIT** 许可，本书中的控制台截图
 取自其公开 README，相关素材在 MIT 许可下使用（详见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)）。
-
-本书是**非官方社区教程**，与腾讯及 Octop 官方无隶属关系；「Octop」「腾讯云」等名称与商标
-归其各自权利人所有。
 
 ---
 

@@ -26,7 +26,7 @@ const chapters = [
 
 export default defineConfig({
   title: 'Learn Octop',
-  description: '一个真实多用户 AI Agent 平台的 16 章解剖课：每章一个心智模型、一段可运行迷你代码、一次真实源码对照。',
+  description: 'Learn Octop：拆解开源多用户 AI Agent 平台 Octop 的 16 章解剖课——每章一个心智模型、一段可运行迷你代码、一次真实源码对照。',
   lang: 'zh-CN',
   base: BASE,
   cleanUrls: true,

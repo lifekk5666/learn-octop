@@ -7,7 +7,6 @@ const root = path.resolve(import.meta.dirname, '..')
 const dest = path.join(root, 'public', 'assets')
 
 const files = [
-  'ch02-agent-loop-v2.svg',
   'brand/avatar.svg',
   'brand/social-preview.png'
 ]
