@@ -33,25 +33,31 @@
 multiple users and multiple agents — a web console, IM channels, knowledge bases, skills, cron jobs,
 and more.
 
-**Learn Octop** is a systematic tutorial about Octop — not "how to use it", but "how it is built".
-Every chapter builds a mental model first (problem → solution → diagram → code), ships a runnable,
-stdlib-only Python example wired to a **real model** (any OpenAI-compatible endpoint, including local
-Ollama), and closes by tracing the same mechanism into the real production codebase.
-
-Plenty of tutorials teach you to build "an agent". Almost none walk through building an actual
-**multi-user platform** — tenant isolation, IM channels, expert teams, memory, proactive care, ACP
-interop. That is the niche this book occupies.
+Plenty of tutorials teach you to build "an agent"; almost none help you read a real platform's
+source — tenant isolation, IM channels, expert teams, memory, proactive care, ACP interop.
+This book fills that gap: it tears Octop down into 16 chapters, one mechanism each, with a runnable
+minimal script and a walk through the real source. By chapter 15 you can bolt the parts back
+together into a ~300-line Mini-Octop of your own.
 
 ## Why it is worth your time
 
-| | Highlight |
+| | What you get |
 |---|---|
-| 🧠 | **Mental model first** — the problem, then the solution, then a diagram, then code |
-| 🏃 | **Runnable with a real model** — stdlib-only examples wired to any OpenAI-compatible endpoint (incl. local Ollama) |
-| 🔍 | **Traced into the real codebase** — tool names, fields and quotes are verified against the Octop source, never invented |
-| 🎨 | **40+ hand-drawn SVGs** — one diagram per mechanism, readable offline |
-| 🧪 | **Machine-checked** — chapter code compiles, claimed line counts match, zero dead links; enforced by CI |
-| 🐍 | **Beginner-friendly** — plain dicts and explicit loops, no comprehensions or lambdas in the teaching code |
+| 🧠 | **Understand before you code** — every chapter starts from "why does this mechanism need to exist", diagram first, code last |
+| 🏃 | **Actually runs** — 14 complete scripts, stdlib only; three env vars wire them to a real model (local Ollama works too) |
+| 🔍 | **Verifiable** — every mechanism is traced into the real Octop source; anything without evidence is labeled a "teaching stand-in", never invented |
+| 🧪 | **Trustworthy** — code compiles, claimed line counts match reality, zero dead links; enforced by CI, not promises |
+| 🐍 | **Beginner-friendly** — plain dicts and explicit `for` loops only; comprehensions and lambdas deliberately avoided |
+| 🎨 | **40+ hand-drawn SVGs** — one diagram per mechanism, readable offline, lecture-ready |
+
+## Who is this for
+
+- Engineers moving from "calling APIs" to "building a platform"
+- Anyone using or extending Octop who wants a source map
+- Instructors teaching agent courses (every chapter ships diagrams, code, and real run output)
+
+Not for: people looking for an "Octop user manual" (see the official docs); people learning a
+specific framework like LangChain — this book deliberately uses only the standard library.
 
 ## What the product looks like
 
