@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: Learn Octop
-  text: 拆解开源多用户 AI Agent 平台 Octop 的 16 章解剖课
-  tagline: 每章：一个心智模型 → 一段可运行迷你代码 → 一次真实源码对照。专家 · 专家团 · 通道 · 知识库 · 记忆 · 定时任务 · 安全。
+  text: 读懂一座真实的 AI Agent 平台
+  tagline: Octop 16 章源码解剖课 · 上游 10k+ ⭐。每章：一个心智模型 → 一段可运行极简 Python → 一次真实源码对照。
   actions:
     - theme: brand
       text: 从第 1 章开始
@@ -13,7 +13,7 @@ hero:
       text: 先读发动机（第 2 章）
       link: /chapters/ch02-agent-loop
     - theme: alt
-      text: GitHub
+      text: 在线阅读 · GitHub
       link: https://github.com/lifekk5666/learn-octop
 
 features:
