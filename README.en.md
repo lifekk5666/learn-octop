@@ -7,12 +7,8 @@
 </p>
 
 <p align="center">
-  Every chapter: a mental model → a runnable minimal Python implementation → a walk through the real source<br>
+  Every chapter: why a mechanism exists → a runnable minimal Python implementation → a walk through the real source<br>
   <sub>experts · expert teams · IM channels · knowledge base · memory · cron · security</sub>
-</p>
-
-<p align="center">
-  <img src="assets/brand/social-preview.png" alt="Learn Octop: a 16-chapter source teardown of a real multi-user AI agent platform" width="900">
 </p>
 
 <p align="center">
@@ -45,9 +41,9 @@ and more. It has **10k+ stars** upstream.
 **Learn Octop** is its systematic Chinese tutorial — not "how to use it", but "how it is built".
 Plenty of tutorials teach you to build "an agent"; almost none help you read a real platform's
 source — a hundred thousand lines, tenant isolation, IM channels, expert teams, memory, cron.
-This book fills that gap: 16 chapters, one mechanism each — build the mental model first, then
-a runnable minimal Python implementation, then a walk through the real source to see how the
-mechanism grew in production. By chapter 15 you can bolt the parts back together into a ~300-line
+This book fills that gap: 16 chapters, one mechanism each — first explain why the mechanism exists
+(with a diagram), then a runnable minimal Python implementation, then a walk through the real source
+to see how the mechanism grew in production. By chapter 15 you can bolt the parts back together into a ~300-line
 Mini-Octop of your own.
 
 ## What you get
@@ -57,6 +53,10 @@ Mini-Octop of your own.
 - 🏃 **It actually runs** — 14 stdlib-only scripts; three env vars wire them to any OpenAI-compatible endpoint (local Ollama works too)
 - 🔍 **Verifiable** — every mechanism is traced into the upstream source; line counts and dead links are checked by CI; anything without evidence is labeled a "teaching stand-in", never invented
 - 🎨 **Reads offline** — 60+ hand-drawn SVGs, one diagram per mechanism, lecture-ready
+
+## Read online
+
+- **Read online**: <https://lifekk5666.github.io/learn-octop/> — navigation, local search, dark mode, mobile-friendly
 
 ## Quick start
 
@@ -91,8 +91,8 @@ No API key yet? Start with the [chapter 2 diagram](chapters/ch02-agent-loop.md) 
 ## What the book looks like
 
 <p align="center">
-  <img src="assets/readme-book-page.png" alt="A chapter page from the online book: mental-model diagram and runnable code on one screen" width="900"><br>
-  <sub>A chapter page from the online book: a mental-model diagram, runnable code, then the walk through the real source.</sub>
+  <img src="assets/readme-book-page.png" alt="A chapter page from the online book: mechanism diagram and runnable code on one screen" width="900"><br>
+  <sub>A chapter page from the online book: a mechanism diagram, runnable code, then the walk through the real source.</sub>
 </p>
 
 <p align="center">
@@ -131,10 +131,6 @@ Reading routes are on the [online site home](https://lifekk5666.github.io/learn-
 
 Not for: people looking for an "Octop user manual" (see the official docs); people learning a
 specific framework like LangChain — this book deliberately uses only the standard library.
-
-## Read online
-
-- **Read online**: <https://lifekk5666.github.io/learn-octop/> — navigation, local search, dark mode, mobile-friendly
 
 ## Contributing
 

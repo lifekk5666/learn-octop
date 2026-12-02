@@ -4,7 +4,7 @@ layout: home
 hero:
   name: Learn Octop
   text: 读懂一座真实的 AI Agent 平台
-  tagline: Octop 16 章源码解剖课 · 上游 10k+ ⭐。每章：一个心智模型 → 一段可运行极简 Python → 一次真实源码对照。
+  tagline: Octop 16 章源码解剖课 · 上游 10k+ ⭐。每章：一个机制为什么存在 → 一段可运行极简 Python → 一次真实源码对照。
   actions:
     - theme: brand
       text: 从第 1 章开始
@@ -18,7 +18,7 @@ hero:
 
 features:
   - icon: 🧠
-    title: 心智模型优先
+    title: 先懂再写
     details: 先讲问题，再讲方案，配图，最后才看代码——每章都从「为什么需要这个机制」讲起。
   - icon: 🏃
     title: 真实模型驱动
@@ -27,7 +27,7 @@ features:
     title: 源码对证
     details: 每个机制都对照真实 Octop 源码拆解，工具名、字段、引语有据可查，不虚构。
   - icon: 🎨
-    title: 40+ 手绘 SVG
+    title: 60+ 手绘 SVG
     details: 每个机制一张图，离线可读，不看代码也能先看懂结构。
   - icon: 🧪
     title: 机器校验
@@ -42,9 +42,9 @@ features:
 [Octop](https://github.com/TencentCloud/Octop) 是一个开源的多用户、多智能体自托管 AI 助理平台
 （Web 控制台、IM 通道、知识库、技能、定时任务……）。
 
-**Learn Octop** 是它的系统性中文学习教程——不是讲「怎么用」，而是拆解「怎么造」：每章先建立
-心智模型，再用一段可运行的极简 Python 代码讲透一个机制，最后带你去 Octop 源码里看这个机制
-在生产环境中长成了什么样。
+**Learn Octop** 是它的系统性中文学习教程——不是讲「怎么用」，而是拆解「怎么造」：每章先讲清
+一个机制为什么存在（配一张图），再用一段可运行的极简 Python 代码讲透它，最后带你去 Octop
+源码里看这个机制在生产环境中长成了什么样。
 
 > 一个循环 + 一双手就是全部起点；专家、专家团、知识库、定时任务，都是在这个循环上一层层叠出来的。
 
