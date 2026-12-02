@@ -33,11 +33,13 @@
 multiple users and multiple agents — a web console, IM channels, knowledge bases, skills, cron jobs,
 and more.
 
+**Learn Octop** is its systematic Chinese tutorial — not "how to use it", but "how it is built".
 Plenty of tutorials teach you to build "an agent"; almost none help you read a real platform's
 source — tenant isolation, IM channels, expert teams, memory, proactive care, ACP interop.
-This book fills that gap: it tears Octop down into 16 chapters, one mechanism each, with a runnable
-minimal script and a walk through the real source. By chapter 15 you can bolt the parts back
-together into a ~300-line Mini-Octop of your own.
+This book fills that gap: 16 chapters, one mechanism each — build the mental model first, then a
+runnable minimal Python implementation, then a walk through the real Octop source to see how the
+mechanism grew in production. By chapter 15 you can bolt the parts back together into a ~300-line
+Mini-Octop of your own.
 
 ## Why it is worth your time
 
