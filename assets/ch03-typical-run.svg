@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 870" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="trBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="870" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="820" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#trBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 两间房交错对话，互不串台</text>
+  <text x="580" y="128" text-anchor="middle" font-size="14" fill="#64748B">客人 A = expert-a:dashboard:u1:dm · 客人 B = expert-a:dashboard:u2:dm（四段键）</text>
+
+  <!-- ===== 第 1 轮：A 旅游 ===== -->
+  <rect x="90" y="150" width="980" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="110" y="174" width="110" height="40" rx="20" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="165" y="200" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">客人 A</text>
+  <text x="240" y="184" font-size="14" fill="#334155">用户：我想去日本旅游，帮我推荐一个城市。</text>
+  <text x="240" y="216" font-size="14" fill="#64748B">模型：推荐京都，秋天有红叶，古寺和庭园最好看。</text>
+
+  <!-- ===== 第 2 轮：B 做饭 ===== -->
+  <rect x="90" y="258" width="980" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="110" y="282" width="110" height="40" rx="20" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="165" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">客人 B</text>
+  <text x="240" y="292" font-size="14" fill="#334155">用户：我想学做红烧肉，讲讲关键步骤。</text>
+  <text x="240" y="324" font-size="14" fill="#64748B">模型：选肥瘦相间的五花肉，先焯水去腥，再炒糖色，小火炖四十分钟收汁。</text>
+
+  <!-- ===== 第 3 轮：A 记得自己房里的事 ===== -->
+  <rect x="90" y="366" width="980" height="88" rx="12" fill="#EFF5FF" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="110" y="390" width="110" height="40" rx="20" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="165" y="416" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">客人 A</text>
+  <text x="240" y="400" font-size="14" fill="#334155">用户：我刚才说想去哪个国家旅游？</text>
+  <text x="240" y="432" font-size="14" fill="#64748B">模型：日本。你刚才提到想去日本旅游，我推荐了京都。</text>
+  <rect x="790" y="393" width="256" height="34" rx="17" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="918" y="416" text-anchor="middle" font-size="13.5" fill="#15803D">✓ 记得自己房里的事</text>
+
+  <!-- ===== 第 4 轮：B 看不见 A 的房 ===== -->
+  <rect x="90" y="474" width="980" height="88" rx="12" fill="#FFF7EC" stroke="#FDBA74" stroke-width="2"/>
+  <rect x="110" y="498" width="110" height="40" rx="20" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="165" y="524" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">客人 B</text>
+  <text x="240" y="508" font-size="14" fill="#334155">用户：我跟你提过旅游的事吗？</text>
+  <text x="240" y="540" font-size="14" fill="#64748B">模型：没有。我们目前只聊过红烧肉。</text>
+  <rect x="790" y="501" width="256" height="34" rx="17" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="918" y="524" text-anchor="middle" font-size="13.5" fill="#C2410C">✗ 别的房间，看不见</text>
+
+  <!-- ===== reset：B 点了「开个新对话」 ===== -->
+  <rect x="90" y="582" width="980" height="44" rx="12" fill="#F7F5FF" stroke="#C7D2FE" stroke-width="2"/>
+  <text x="580" y="610" text-anchor="middle" font-size="14" fill="#4338CA">B 点了「开个新对话」：reset —— 登记行改指新房 thr_9f3c21de，旧房行李原样封存</text>
+
+  <!-- ===== 第 5 轮：新房是空的 ===== -->
+  <rect x="90" y="646" width="980" height="88" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+  <rect x="110" y="670" width="110" height="40" rx="20" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="165" y="696" text-anchor="middle" font-size="14" font-weight="700" fill="#6D28D9">B · 新房</text>
+  <text x="240" y="680" font-size="14" fill="#334155">用户：我们刚才聊了什么？</text>
+  <text x="240" y="712" font-size="14" fill="#64748B">模型：这是我们对话的开始，我还不了解之前聊过什么。</text>
+  <rect x="790" y="673" width="256" height="34" rx="17" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="918" y="696" text-anchor="middle" font-size="13.5" fill="#C2410C">✗ 新房是空房间</text>
+
+  <!-- ===== 底部要点 ===== -->
+  <rect x="180" y="754" width="800" height="42" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="781" text-anchor="middle" font-size="15" fill="#334155">关灯实验：把拍 2 换成发空列表 —— 模型立刻「失忆」</text>
+  <rect x="230" y="808" width="700" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="830" text-anchor="middle" font-size="14" fill="#334155">「不串台」由代码保证，与模型无关 · reset 换房，旧账封存</text>
+</svg>

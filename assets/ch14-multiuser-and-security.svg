@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="c14Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="c14Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 背景 ===== -->
+  <rect width="1200" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1160" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="48" width="1060" height="62" rx="12" fill="url(#c14Banner)"/>
+  <text x="600" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">第 14 章 · 多用户与安全</text>
+  <text x="600" y="136" text-anchor="middle" font-size="17" fill="#64748B">能力越大，闸门越要结实</text>
+
+  <!-- ===== 左：请求带令牌 ===== -->
+  <rect x="90" y="200" width="230" height="180" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="205" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">请求 + 门禁卡</text>
+  <rect x="118" y="262" width="174" height="42" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="205" y="280" text-anchor="middle" font-size="11.5" fill="#334155">载荷：sub · role · exp</text>
+  <text x="205" y="296" text-anchor="middle" font-size="11.5" fill="#334155">HMAC-SHA256 签名</text>
+  <text x="205" y="330" text-anchor="middle" font-size="12" fill="#64748B">改一个字节就露馅</text>
+  <text x="205" y="352" text-anchor="middle" font-size="12" fill="#64748B">过期卡一律作废</text>
+
+  <!-- ===== 中：门卫与闸门 ===== -->
+  <rect x="450" y="180" width="280" height="220" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="590" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">门卫 · 权限闸门</text>
+  <text x="590" y="252" text-anchor="middle" font-size="13" fill="#9A3412">先验身份，再判角色</text>
+  <text x="590" y="288" text-anchor="middle" font-size="13" fill="#9A3412">会话开了 yolo → 直接放行</text>
+  <text x="590" y="312" text-anchor="middle" font-size="13" fill="#9A3412">默认 ask → 危险工具请示人工</text>
+  <text x="590" y="348" text-anchor="middle" font-size="12.5" fill="#94A3B8">闸门是代码，不是提示词</text>
+  <text x="590" y="372" text-anchor="middle" font-size="12.5" fill="#94A3B8">拒绝不是报错，是正常出口</text>
+
+  <line x1="320" y1="270" x2="444" y2="270" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#c14Blue)"/>
+  <text x="380" y="258" text-anchor="middle" font-size="12.5" fill="#64748B">验卡</text>
+
+  <!-- ===== 右：agent 执行 ===== -->
+  <rect x="870" y="200" width="240" height="180" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="990" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">Agent · 动手</text>
+  <text x="990" y="272" text-anchor="middle" font-size="13" fill="#16A34A">删文件 · 执行命令</text>
+  <text x="990" y="300" text-anchor="middle" font-size="13" fill="#16A34A">每一步都记进审计日志</text>
+  <text x="990" y="340" text-anchor="middle" font-size="12" fill="#94A3B8">模型没有任何绕过闸门的小路</text>
+
+  <line x1="730" y1="270" x2="864" y2="270" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#c14Blue)"/>
+  <text x="797" y="258" text-anchor="middle" font-size="12.5" fill="#64748B">放行才执行</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="200" y="440" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="600" y="464" text-anchor="middle" font-size="14" fill="#334155">先验身份 → 再判角色 → 每个危险动作前过一道<tspan font-weight="700">代码写的闸门</tspan></text>
+  <text x="600" y="486" text-anchor="middle" font-size="14" fill="#334155">拦住危险动作的从来不是模型的「自觉」</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="sqBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="sqOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+    <marker id="sqGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题 ===== -->
+  <text x="580" y="70" text-anchor="middle" font-size="22" font-weight="700" fill="#1E40AF">一次 ACP 会话的完整时序</text>
+  <text x="580" y="100" text-anchor="middle" font-size="14" fill="#64748B">三个阶段：握手与立项 → 一个回合 → 权限往返与收尾</text>
+
+  <!-- ===== 生命线 ===== -->
+  <rect x="140" y="130" width="230" height="50" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="255" y="161" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">宿主 Octop（client）</text>
+  <line x1="255" y1="180" x2="255" y2="560" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <rect x="790" y="130" width="230" height="50" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="905" y="161" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">runner 进程（agent）</text>
+  <line x1="905" y1="180" x2="905" y2="560" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <!-- ===== 阶段一 ===== -->
+  <rect x="430" y="132" width="170" height="26" rx="13" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="515" y="150" text-anchor="middle" font-size="12" fill="#334155">阶段一 · 握手与立项</text>
+  <line x1="255" y1="206" x2="901" y2="206" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#sqBlue)"/>
+  <text x="578" y="198" text-anchor="middle" font-size="12.5" fill="#334155">initialize（协议版本、客户端能力）→ 回报版本与 agent 能力</text>
+  <line x1="255" y1="246" x2="901" y2="246" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#sqBlue)"/>
+  <text x="578" y="238" text-anchor="middle" font-size="12.5" fill="#334155">session/new（工作目录）→ sessionId</text>
+
+  <!-- ===== 阶段二 ===== -->
+  <rect x="430" y="272" width="170" height="26" rx="13" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="515" y="290" text-anchor="middle" font-size="12" fill="#334155">阶段二 · 一个回合</text>
+  <line x1="255" y1="316" x2="901" y2="316" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#sqBlue)"/>
+  <text x="578" y="308" text-anchor="middle" font-size="12.5" fill="#334155">session/prompt（用户消息）</text>
+
+  <!-- runner 内部自环 -->
+  <path d="M 905 340 C 1010 340, 1010 384, 909 384" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#sqGray)"/>
+  <text x="1024" y="356" text-anchor="middle" font-size="11.5" fill="#64748B">agent loop：问模型</text>
+  <text x="1024" y="374" text-anchor="middle" font-size="11.5" fill="#64748B">调工具 · 看结果</text>
+
+  <line x1="905" y1="410" x2="259" y2="410" stroke="#F97316" stroke-width="2.5" marker-end="url(#sqOrange)"/>
+  <text x="578" y="402" text-anchor="middle" font-size="12.5" fill="#334155">session/update：思考、正文、工具卡片（流式）</text>
+
+  <!-- ===== 阶段三 ===== -->
+  <rect x="430" y="428" width="170" height="26" rx="13" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="515" y="446" text-anchor="middle" font-size="12" fill="#334155">阶段三 · 权限与收尾</text>
+  <line x1="905" y1="474" x2="259" y2="474" stroke="#F97316" stroke-width="2.5" marker-end="url(#sqOrange)"/>
+  <text x="578" y="466" text-anchor="middle" font-size="12.5" fill="#334155">session/request_permission（敏感工具需拍板）</text>
+  <line x1="255" y1="508" x2="901" y2="508" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#sqBlue)"/>
+  <text x="578" y="500" text-anchor="middle" font-size="12.5" fill="#334155">回一个选中的选项（allow / reject）</text>
+  <line x1="905" y1="542" x2="259" y2="542" stroke="#F97316" stroke-width="2.5" marker-end="url(#sqOrange)"/>
+  <text x="578" y="534" text-anchor="middle" font-size="12.5" fill="#334155">继续播报 + prompt 应答（stopReason，回合结束）</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="576" width="800" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="598" text-anchor="middle" font-size="13" fill="#334155">请求箭头有两个方向——<tspan font-weight="700">请示权在干活的一方</tspan></text>
+</svg>

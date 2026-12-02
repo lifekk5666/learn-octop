@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="c13Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="c13Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="c13Orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 背景 ===== -->
+  <rect width="1200" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1160" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="48" width="1060" height="62" rx="12" fill="url(#c13Banner)"/>
+  <text x="600" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">第 13 章 · ACP 协议</text>
+  <text x="600" y="136" text-anchor="middle" font-size="17" fill="#64748B">大脑可以搬家，对话协议不变</text>
+
+  <!-- ===== 左：宿主 ===== -->
+  <rect x="90" y="200" width="250" height="180" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="215" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">宿主 · Octop 本体</text>
+  <text x="215" y="272" text-anchor="middle" font-size="13" fill="#334155">握手 · 立项 · 派活</text>
+  <text x="215" y="300" text-anchor="middle" font-size="13" fill="#334155">收到请示就拍板</text>
+  <text x="215" y="340" text-anchor="middle" font-size="12" fill="#94A3B8">只当「接线员」</text>
+
+  <!-- ===== 中：对讲机 ===== -->
+  <rect x="450" y="180" width="260" height="220" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="580" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">ACP · 对讲机规程</text>
+  <text x="580" y="252" text-anchor="middle" font-size="13" fill="#9A3412">stdin / stdout 上的 JSON-RPC</text>
+  <text x="580" y="288" text-anchor="middle" font-size="13" fill="#9A3412">initialize · session/new</text>
+  <text x="580" y="312" text-anchor="middle" font-size="13" fill="#9A3412">session/prompt · session/update</text>
+  <text x="580" y="348" text-anchor="middle" font-size="12.5" fill="#94A3B8">请求要应答，通知只播报</text>
+  <text x="580" y="372" text-anchor="middle" font-size="12.5" fill="#94A3B8">请示权在干活的一方</text>
+
+  <line x1="340" y1="250" x2="444" y2="250" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#c13Blue)"/>
+  <text x="392" y="238" text-anchor="middle" font-size="12.5" fill="#64748B">请求 →</text>
+  <line x1="444" y1="320" x2="344" y2="320" stroke="#F97316" stroke-width="2.5" marker-end="url(#c13Orange)"/>
+  <text x="392" y="340" text-anchor="middle" font-size="12.5" fill="#64748B">← 播报 / 请示</text>
+
+  <!-- ===== 右：runner ===== -->
+  <rect x="860" y="200" width="250" height="180" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="985" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">runner · 另一个进程</text>
+  <text x="985" y="272" text-anchor="middle" font-size="13" fill="#16A34A">内部照跑第 2 章的循环</text>
+  <text x="985" y="300" text-anchor="middle" font-size="13" fill="#16A34A">每一拍播报给宿主</text>
+  <text x="985" y="340" text-anchor="middle" font-size="12" fill="#94A3B8">换大脑不换协议</text>
+
+  <line x1="710" y1="250" x2="854" y2="250" stroke="#F97316" stroke-width="2.5" marker-end="url(#c13Orange)"/>
+  <text x="780" y="238" text-anchor="middle" font-size="12.5" fill="#64748B">← 派活</text>
+  <line x1="854" y1="320" x2="714" y2="320" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#c13Blue)"/>
+  <text x="784" y="340" text-anchor="middle" font-size="12.5" fill="#64748B">流式播报 →</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="200" y="440" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="600" y="464" text-anchor="middle" font-size="14" fill="#334155">先握手（initialize）→ 再立项（session/new）→ 逐回合喊话（session/prompt）</text>
+  <text x="600" y="486" text-anchor="middle" font-size="14" fill="#334155">协议是契约：<tspan font-weight="700">先验货，再合作</tspan></text>
+</svg>

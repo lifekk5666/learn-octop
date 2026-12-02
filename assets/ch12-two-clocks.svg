@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="tcBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="420" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="380" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题 ===== -->
+  <text x="580" y="72" text-anchor="middle" font-size="22" font-weight="700" fill="#1E40AF">给 while 循环装上两只发条</text>
+  <text x="580" y="102" text-anchor="middle" font-size="14" fill="#64748B">你不发消息它就沉默——两只发条让它自己开口</text>
+
+  <!-- ===== 左：定时任务 ===== -->
+  <rect x="100" y="140" width="380" height="130" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="290" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">定时任务 · 认钟表</text>
+  <text x="290" y="206" text-anchor="middle" font-size="13.5" fill="#334155">interval 每 N 秒 · date 一次性</text>
+  <text x="290" y="232" text-anchor="middle" font-size="13.5" fill="#334155">cron 五段表达式 · 事件触发</text>
+  <text x="290" y="256" text-anchor="middle" font-size="12" fill="#64748B">分毫不差，对钟表负责</text>
+
+  <!-- ===== 右：主动关怀 ===== -->
+  <rect x="680" y="140" width="380" height="130" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="870" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">主动关怀 · 认时机</text>
+  <text x="870" y="206" text-anchor="middle" font-size="13.5" fill="#334155">随机时刻 + 三道闸门</text>
+  <text x="870" y="232" text-anchor="middle" font-size="13.5" fill="#334155">深夜不打扰 · 忙时不插嘴</text>
+  <text x="870" y="256" text-anchor="middle" font-size="12" fill="#64748B">恰如其分，对分寸负责</text>
+
+  <!-- ===== 汇合 ===== -->
+  <line x1="290" y1="270" x2="540" y2="330" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#tcBlue)"/>
+  <line x1="870" y1="270" x2="620" y2="330" stroke="#F97316" stroke-width="2.5" marker-end="url(#tcBlue)"/>
+  <text x="380" y="308" text-anchor="middle" font-size="12.5" fill="#64748B">时机成熟</text>
+  <text x="790" y="308" text-anchor="middle" font-size="12.5" fill="#64748B">闸门全过</text>
+
+  <rect x="380" y="332" width="400" height="44" rx="10" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="580" y="360" text-anchor="middle" font-size="14" font-weight="700" fill="#15803D">组装一条消息 → 送进目标会话或通道</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 480" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ad16Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ad16Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="ad16Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="480" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="440" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ad16Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">从装依赖到第一个专家的五步</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">每一步的产出都是下一步的输入；唯一可能卡住的是第 4 步——没有模型，前四步只是空转</text>
+
+  <!-- ===== 五步链 ===== -->
+  <rect x="80" y="160" width="180" height="90" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="170" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">1. 装依赖</text>
+  <text x="170" y="218" text-anchor="middle" font-size="12.5" fill="#334155">make install</text>
+  <text x="170" y="238" text-anchor="middle" font-size="12.5" fill="#334155">（uv sync）</text>
+
+  <rect x="290" y="160" width="180" height="90" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="380" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">2. 起服务</text>
+  <text x="380" y="218" text-anchor="middle" font-size="12.5" fill="#334155">octop run</text>
+  <text x="380" y="238" text-anchor="middle" font-size="12.5" fill="#334155">或 make dev</text>
+
+  <rect x="500" y="160" width="180" height="90" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="590" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">3. 开控制台</text>
+  <text x="590" y="218" text-anchor="middle" font-size="12.5" fill="#334155">http://127.0.0.1:8088</text>
+  <text x="590" y="238" text-anchor="middle" font-size="12.5" fill="#334155">React 控制台</text>
+
+  <rect x="710" y="160" width="180" height="90" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="800" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">4. 配模型</text>
+  <text x="800" y="218" text-anchor="middle" font-size="12.5" fill="#334155">供应商 + API Key</text>
+  <text x="800" y="238" text-anchor="middle" font-size="12.5" fill="#334155">OpenAI 兼容即可</text>
+
+  <rect x="920" y="160" width="180" height="90" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1010" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">5. 建第一个专家</text>
+  <text x="1010" y="218" text-anchor="middle" font-size="12.5" fill="#15803D">选人格 · 写提示词</text>
+  <text x="1010" y="238" text-anchor="middle" font-size="12.5" fill="#15803D">开聊</text>
+
+  <line x1="260" y1="205" x2="284" y2="205" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ad16Blue)"/>
+  <line x1="470" y1="205" x2="494" y2="205" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ad16Blue)"/>
+  <line x1="680" y1="205" x2="704" y2="205" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ad16Blue)"/>
+  <line x1="890" y1="205" x2="914" y2="205" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ad16Blue)"/>
+
+  <!-- 卡住分支 -->
+  <rect x="710" y="300" width="180" height="70" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="800" y="328" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B91C1C">没配模型？</text>
+  <text x="800" y="352" text-anchor="middle" font-size="12.5" fill="#B91C1C">专家不会说话，先回第 4 步</text>
+  <line x1="800" y1="250" x2="800" y2="294" stroke="#DC2626" stroke-width="2" marker-end="url(#ad16Red)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="412" width="800" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="434" text-anchor="middle" font-size="13" fill="#334155">教程里的「脱水」示例至此全部还原成工程实体——接下来去 src/octop 对号入座</text>
+</svg>

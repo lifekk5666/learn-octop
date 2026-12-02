@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bcmBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="bcmOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="700" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="660" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#bcmBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">四颗外脑 × 章节地图</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">每颗外脑的代码落在哪些章节 —— 独立仓库、各自发版</text>
+
+  <!-- ===== 外脑一 · octop-harness ===== -->
+  <rect x="60" y="156" width="300" height="160" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="188" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">外脑一 · octop-harness</text>
+  <text x="210" y="214" text-anchor="middle" font-size="11.5" fill="#9A3412">智能体运行时 —— 独立仓库、各自发版</text>
+  <text x="210" y="236" text-anchor="middle" font-size="11" fill="#9A3412">循环 · teams · subagents · skills · acp</text>
+  <text x="210" y="258" text-anchor="middle" font-size="10.5" fill="#B45309">30+ 生产模块：middleware · security · cli …</text>
+
+  <line x1="360" y1="186" x2="394" y2="186" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+  <line x1="360" y1="240" x2="394" y2="240" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+  <line x1="360" y1="294" x2="394" y2="294" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+
+  <rect x="400" y="164" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="570" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 2 章 · Agent Loop：大脑</text>
+  <text x="570" y="200" text-anchor="middle" font-size="10.5" fill="#334155">循环原型 · 真实实现经 deepagents 在 harness</text>
+  <rect x="760" y="164" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="930" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 3 章 · 会话与多用户</text>
+  <text x="930" y="200" text-anchor="middle" font-size="10.5" fill="#334155">房号 thread · 循环按 thread 落盘 checkpoint</text>
+  <rect x="400" y="218" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="570" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 5 章 · 专家团 Teams</text>
+  <text x="570" y="254" text-anchor="middle" font-size="10.5" fill="#334155">octop_harness/teams/TeamManager 协调成员</text>
+  <rect x="760" y="218" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="930" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 6 章 · 子智能体与委派</text>
+  <text x="930" y="254" text-anchor="middle" font-size="10.5" fill="#334155">subagents/loader.py · deepagents 的 task 派工</text>
+  <rect x="400" y="272" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="570" y="290" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 7 章 · 技能与插件</text>
+  <text x="570" y="308" text-anchor="middle" font-size="10.5" fill="#334155">skills 中间件 · plugins/loader.py</text>
+  <rect x="760" y="272" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="930" y="290" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 13 章 · ACP 协议</text>
+  <text x="930" y="308" text-anchor="middle" font-size="10.5" fill="#334155">agent.py 遥控图 · acp/service.py 握手</text>
+
+  <!-- ===== 外脑二 · octop-gateway ===== -->
+  <rect x="60" y="332" width="300" height="72" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="362" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑二 · octop-gateway</text>
+  <text x="210" y="386" text-anchor="middle" font-size="11" fill="#9A3412">IM 协议桥：channels/ · manager.py</text>
+  <line x1="360" y1="368" x2="394" y2="368" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+  <rect x="400" y="346" width="700" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="750" y="364" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 10 章 · 通道：接入 IM</text>
+  <text x="750" y="382" text-anchor="middle" font-size="10.5" fill="#334155">channels/ 各平台适配 · 收发包 · 去重 · push_routing 推送路由</text>
+
+  <!-- ===== 外脑三 · octop-memory ===== -->
+  <rect x="60" y="428" width="300" height="72" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="458" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑三 · octop-memory</text>
+  <text x="210" y="482" text-anchor="middle" font-size="11" fill="#9A3412">分层记忆：pipeline · storage</text>
+  <line x1="360" y1="464" x2="394" y2="464" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+  <rect x="400" y="442" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="570" y="460" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 9 章 · 记忆</text>
+  <text x="570" y="478" text-anchor="middle" font-size="10.5" fill="#334155">捕获 · 召回 · 排序 · 存储全流程</text>
+  <rect x="760" y="442" width="340" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="930" y="460" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 13 章 · ACP 协议</text>
+  <text x="930" y="478" text-anchor="middle" font-size="10.5" fill="#334155">记忆作为回环 MCP 挂给 runner（开了才挂）</text>
+
+  <!-- ===== 外脑四 · octop-browser ===== -->
+  <rect x="60" y="524" width="300" height="72" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="554" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑四 · octop-browser</text>
+  <text x="210" y="578" text-anchor="middle" font-size="11" fill="#9A3412">CDP 自动化：cdp · dom · actions</text>
+  <line x1="360" y1="560" x2="394" y2="560" stroke="#F97316" stroke-width="2" marker-end="url(#bcmOrange)"/>
+  <rect x="400" y="538" width="700" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="750" y="556" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1D4ED8">第 16 章 · 进阶指引（无专属章节）</text>
+  <text x="750" y="574" text-anchor="middle" font-size="10.5" fill="#334155">infra/control/ 远程操控面：浏览器 · 桌面 · 移动端</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="616" width="800" height="30" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="635" text-anchor="middle" font-size="12.5" fill="#334155">四颗外脑各自成库、各自发版 —— Octop 主仓库只负责接线：行为属于库就改库（第 16 章）</text>
+</svg>

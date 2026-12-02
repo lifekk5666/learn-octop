@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <radialGradient id="avBg" cx="0.32" cy="0.22" r="1.05">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.6" stop-color="#122047"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </radialGradient>
+    <linearGradient id="avBody" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="0.55" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="avArmA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="avArmB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#avBg)"/>
+
+  <!-- 星点装饰 -->
+  <circle cx="86" cy="104" r="3" fill="#60A5FA" opacity="0.85"/>
+  <circle cx="438" cy="122" r="2.4" fill="#93C5FD" opacity="0.75"/>
+  <circle cx="66" cy="336" r="2.2" fill="#BFDBFE" opacity="0.6"/>
+  <circle cx="446" cy="352" r="3" fill="#60A5FA" opacity="0.8"/>
+  <circle cx="414" cy="66" r="1.8" fill="#DBEAFE" opacity="0.55"/>
+  <circle cx="120" cy="452" r="1.8" fill="#93C5FD" opacity="0.5"/>
+
+  <!-- 光环 -->
+  <circle cx="256" cy="248" r="198" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="3 12" opacity="0.55"/>
+  <circle cx="256" cy="248" r="216" fill="none" stroke="#1E40AF" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- 触手（压在头下方） -->
+  <path d="M 180 300 C 150 345, 112 380, 96 424 C 88 446, 92 466, 104 476" stroke="url(#avArmA)" stroke-width="21" stroke-linecap="round" fill="none"/>
+  <path d="M 214 312 C 194 366, 168 414, 146 452 C 138 468, 144 482, 156 486" stroke="url(#avArmB)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M 244 318 C 236 382, 222 438, 210 474 C 206 487, 214 499, 225 500" stroke="url(#avArmA)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M 268 318 C 276 382, 290 438, 302 474 C 306 487, 298 499, 287 500" stroke="url(#avArmA)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M 298 312 C 318 366, 344 414, 366 452 C 374 468, 368 482, 356 486" stroke="url(#avArmB)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M 332 300 C 362 345, 400 380, 416 424 C 424 446, 420 466, 408 476" stroke="url(#avArmA)" stroke-width="21" stroke-linecap="round" fill="none"/>
+
+  <!-- 吸盘 -->
+  <circle cx="136" cy="393" r="4.4" fill="#FED7AA" opacity="0.9"/>
+  <circle cx="107" cy="430" r="4" fill="#FED7AA" opacity="0.85"/>
+  <circle cx="95" cy="455" r="3.6" fill="#FED7AA" opacity="0.8"/>
+  <circle cx="181" cy="405" r="4.4" fill="#FFEDD5" opacity="0.9"/>
+  <circle cx="158" cy="440" r="3.8" fill="#FFEDD5" opacity="0.85"/>
+  <circle cx="222" cy="415" r="4" fill="#FED7AA" opacity="0.9"/>
+  <circle cx="212" cy="455" r="3.6" fill="#FED7AA" opacity="0.85"/>
+  <circle cx="290" cy="415" r="4" fill="#FED7AA" opacity="0.9"/>
+  <circle cx="300" cy="455" r="3.6" fill="#FED7AA" opacity="0.85"/>
+  <circle cx="331" cy="405" r="4.4" fill="#FFEDD5" opacity="0.9"/>
+  <circle cx="354" cy="440" r="3.8" fill="#FFEDD5" opacity="0.85"/>
+  <circle cx="376" cy="393" r="4.4" fill="#FED7AA" opacity="0.9"/>
+  <circle cx="405" cy="430" r="4" fill="#FED7AA" opacity="0.85"/>
+  <circle cx="417" cy="455" r="3.6" fill="#FED7AA" opacity="0.8"/>
+
+  <!-- 头 -->
+  <ellipse cx="256" cy="218" rx="116" ry="98" fill="url(#avBody)"/>
+  <ellipse cx="205" cy="172" rx="56" ry="38" fill="#FFFFFF" opacity="0.30"/>
+
+  <!-- 眼 -->
+  <ellipse cx="214" cy="206" rx="34" ry="40" fill="#FFFFFF"/>
+  <ellipse cx="298" cy="206" rx="34" ry="40" fill="#FFFFFF"/>
+  <circle cx="218" cy="212" r="15" fill="#0F172A"/>
+  <circle cx="294" cy="212" r="15" fill="#0F172A"/>
+  <circle cx="223" cy="206" r="5.4" fill="#FFFFFF"/>
+  <circle cx="299" cy="206" r="5.4" fill="#FFFFFF"/>
+
+  <!-- 腮红与嘴 -->
+  <circle cx="170" cy="248" r="13" fill="#FDA4AF" opacity="0.45"/>
+  <circle cx="342" cy="248" r="13" fill="#FDA4AF" opacity="0.45"/>
+  <path d="M 234 262 Q 256 280 278 262" stroke="#7C2D12" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

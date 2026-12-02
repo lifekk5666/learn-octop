@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="mntBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="mntOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="760" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="720" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="580" y="72" text-anchor="middle" font-size="22" font-weight="700" fill="#1E40AF">ACP 是怎么挂到 agent 上的</text>
+  <text x="580" y="102" text-anchor="middle" font-size="14" fill="#64748B">三件事：挂一张标签、把执行体换到隔壁进程、每回合递三样行李</text>
+
+  <rect x="70" y="130" width="440" height="430" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="90" y="162" font-size="15.5" font-weight="700" fill="#1D4ED8">Octop 进程 · 宿主（退成前台）</text>
+
+  <rect x="90" y="180" width="400" height="96" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="108" y="204" font-size="14" font-weight="700" fill="#1E40AF">① 挂牌子：专家卡片上写三行</text>
+  <text x="108" y="228" font-size="12.5" fill="#334155">kind = managed</text>
+  <text x="108" y="248" font-size="12.5" fill="#334155">managed_runner = claude_code   ← 交给谁</text>
+  <text x="108" y="268" font-size="12.5" fill="#334155">workspace_dir = ~/abc   ← 在哪儿干活</text>
+
+  <rect x="90" y="292" width="400" height="104" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="108" y="316" font-size="14" font-weight="700" fill="#1E40AF">② 每回合出发前装行李</text>
+  <text x="108" y="340" font-size="12.5" fill="#334155">attach_managed_turn(manager, agent_id, req)</text>
+  <text x="108" y="360" font-size="12.5" fill="#334155">只对 kind = managed 生效，原生专家直接跳过</text>
+  <text x="108" y="380" font-size="12.5" fill="#334155">填 4 个键：工具清单 / 会话模式 / 审批 / 便条</text>
+
+  <rect x="90" y="412" width="400" height="104" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="108" y="436" font-size="14" font-weight="700" fill="#1E40AF">③ 按需开六扇回环小门</text>
+  <text x="108" y="460" font-size="12.5" fill="#334155">knowledge · agents · files</text>
+  <text x="108" y="480" font-size="12.5" fill="#334155">cron · memory · plugins</text>
+  <text x="108" y="500" font-size="12.5" fill="#334155">没选知识库就不开，没开记忆也不开</text>
+
+  <text x="90" y="544" font-size="12" fill="#64748B">宿主不算 token、不跑循环：收消息、记历史、弹权限卡与文件卡</text>
+
+  <rect x="650" y="130" width="440" height="430" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <text x="670" y="162" font-size="15.5" font-weight="700" fill="#C2410C">runner 子进程 · 外接大脑（真正干活的）</text>
+
+  <rect x="670" y="180" width="400" height="96" rx="10" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="688" y="204" font-size="14" font-weight="700" fill="#9A3412">它自己的 while 循环</text>
+  <text x="688" y="228" font-size="12.5" fill="#7C2D12">就是第 2 章那四拍：问模型、调工具、看结果</text>
+  <text x="688" y="248" font-size="12.5" fill="#7C2D12">一个字没改，只是每拍都往管子外播报一句</text>
+
+  <rect x="670" y="292" width="400" height="104" rx="10" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="688" y="316" font-size="14" font-weight="700" fill="#9A3412">它自己的模型与判断</text>
+  <text x="688" y="340" font-size="12.5" fill="#7C2D12">怎么想、怎么拆任务，它说了算</text>
+  <text x="688" y="360" font-size="12.5" fill="#7C2D12">宿主只负责把话递进来、把播报转出去</text>
+  <text x="688" y="380" font-size="12.5" fill="#7C2D12">两边用的甚至不是同一个模型</text>
+
+  <rect x="670" y="412" width="400" height="104" rx="10" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="688" y="436" font-size="14" font-weight="700" fill="#9A3412">它自己的工具与工作目录</text>
+  <text x="688" y="460" font-size="12.5" fill="#7C2D12">真正动磁盘的是它，宿主碰不到那些文件</text>
+  <text x="688" y="480" font-size="12.5" fill="#7C2D12">技能包用软链接放进 .claude/skills 这类目录</text>
+  <text x="688" y="500" font-size="12.5" fill="#7C2D12">因为 runner 只认自己那套目录习惯</text>
+
+  <text x="670" y="544" font-size="12" fill="#64748B">换 runner 只换这个盒子：opencode / codebuddy / cursor_cli 随便挑</text>
+
+  <rect x="530" y="176" width="100" height="346" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="580" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">一根管子</text>
+  <text x="580" y="222" text-anchor="middle" font-size="11" fill="#64748B">stdin / stdout</text>
+  <text x="580" y="240" text-anchor="middle" font-size="11" fill="#64748B">JSON-RPC</text>
+
+  <line x1="514" y1="300" x2="646" y2="300" stroke="#3B82F6" stroke-width="2" marker-end="url(#mntBlue)"/>
+  <text x="580" y="288" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">派活</text>
+
+  <line x1="646" y1="418" x2="514" y2="418" stroke="#F97316" stroke-width="2" marker-end="url(#mntOrange)"/>
+  <text x="580" y="438" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C2410C">播报</text>
+  <text x="580" y="456" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C2410C">请示</text>
+
+  <text x="70" y="598" font-size="13.5" font-weight="700" fill="#1E40AF">三样行李：随 session/new 一起递过去，缺一样它就没法好好干活</text>
+
+  <rect x="70" y="610" width="330" height="76" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="88" y="636" font-size="14" font-weight="700" fill="#0F172A">① 工作目录</text>
+  <text x="88" y="660" font-size="12" fill="#475569">在哪儿干活（cwd），文件就落在这儿</text>
+
+  <rect x="415" y="610" width="330" height="76" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="433" y="636" font-size="14" font-weight="700" fill="#0F172A">② 工具清单</text>
+  <text x="433" y="660" font-size="12" fill="#475569">能用哪些 MCP 工具，含六扇回环门</text>
+
+  <rect x="760" y="610" width="330" height="76" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="778" y="636" font-size="14" font-weight="700" fill="#0F172A">③ 规矩</text>
+  <text x="778" y="660" font-size="12" fill="#475569">会话模式（ask/craft/plan）+ 审批 + 便条</text>
+</svg>

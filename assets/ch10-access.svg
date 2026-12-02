@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ac10Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ac10Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="ac10Green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22C55E"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="600" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="560" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ac10Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">消息怎么送上门 —— 微信「打电话问」，飞书「拉专线听」</text>
+
+  <!-- ===== 左：微信 · 长轮询 ===== -->
+  <rect x="50" y="120" width="515" height="370" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="307" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">微信 · 长轮询（getUpdates）</text>
+  <text x="307" y="172" text-anchor="middle" font-size="12" fill="#64748B">你不停打电话问，服务器举着不放</text>
+
+  <rect x="75" y="195" width="150" height="52" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="150" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">你的电脑</text>
+  <text x="150" y="236" text-anchor="middle" font-size="11" fill="#64748B">Octop 进程（家宽即可）</text>
+
+  <rect x="360" y="195" width="150" height="52" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="435" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">微信 iLink 服务器</text>
+  <text x="435" y="236" text-anchor="middle" font-size="11" fill="#64748B">ilinkai.weixin.qq.com</text>
+
+  <line x1="150" y1="247" x2="150" y2="390" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="435" y1="247" x2="435" y2="390" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="307" y="264" text-anchor="middle" font-size="12" fill="#334155">① getUpdates：「有新消息吗？」（带上游标）</text>
+  <line x1="156" y1="272" x2="429" y2="272" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ac10Blue)"/>
+
+  <rect x="222" y="284" width="170" height="38" rx="8" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="307" y="300" text-anchor="middle" font-size="11" font-weight="700" fill="#9A3412">② 服务器举着不放</text>
+  <text x="307" y="315" text-anchor="middle" font-size="10.5" fill="#C2410C">有消息或满 35 秒才应答</text>
+
+  <text x="307" y="334" text-anchor="middle" font-size="12" fill="#334155">③ 返回 msgs（这轮等到的）+ 新游标</text>
+  <line x1="429" y1="342" x2="156" y2="342" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ac10Blue)"/>
+
+  <text x="307" y="374" text-anchor="middle" font-size="12" fill="#64748B">回存游标，接着问——无消息就空转，几乎不耗流量</text>
+
+  <text x="75" y="418" font-size="11.5" fill="#334155">凭证：一枚 token（配置 {token, bot_uin}）</text>
+  <text x="75" y="436" font-size="11.5" fill="#334155">首次扫码建立会话；过期 -14 → 暂停 5 分钟等重扫</text>
+  <text x="75" y="454" font-size="11.5" font-weight="700" fill="#15803D">无需公网 IP，家用网络就能跑</text>
+
+  <!-- ===== 右：飞书 · WebSocket 长连接 ===== -->
+  <rect x="605" y="120" width="515" height="370" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="862" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#15803D">飞书 · WebSocket 长连接</text>
+  <text x="862" y="172" text-anchor="middle" font-size="12" fill="#64748B">先拉一条双向专线，服务器随时主动推</text>
+
+  <rect x="630" y="195" width="150" height="52" rx="10" fill="#FFFFFF" stroke="#22C55E" stroke-width="2"/>
+  <text x="705" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#15803D">你的电脑</text>
+  <text x="705" y="236" text-anchor="middle" font-size="11" fill="#64748B">Octop 进程（家宽即可）</text>
+
+  <rect x="890" y="195" width="150" height="52" rx="10" fill="#FFFFFF" stroke="#22C55E" stroke-width="2"/>
+  <text x="965" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#15803D">飞书服务器</text>
+  <text x="965" y="236" text-anchor="middle" font-size="11" fill="#64748B">开放平台应用</text>
+
+  <line x1="705" y1="247" x2="705" y2="390" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="965" y1="247" x2="965" y2="390" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="835" y="262" text-anchor="middle" font-size="12" fill="#334155">① 建专线：app_id + app_secret 握手</text>
+  <line x1="788" y1="268" x2="882" y2="268" stroke="#22C55E" stroke-width="3"/>
+  <line x1="788" y1="276" x2="882" y2="276" stroke="#22C55E" stroke-width="3"/>
+
+  <text x="835" y="296" text-anchor="middle" font-size="12" fill="#334155">② 有消息就顺着专线推（随时）</text>
+  <line x1="882" y1="304" x2="788" y2="304" stroke="#22C55E" stroke-width="2.5" marker-end="url(#ac10Green)"/>
+
+  <rect x="750" y="318" width="170" height="40" rx="8" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="835" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#9A3412">③ SDK 回调 on_message(data)</text>
+  <text x="835" y="349" text-anchor="middle" font-size="10.5" fill="#C2410C">整理 raw → 交 parse_inbound</text>
+
+  <text x="630" y="418" font-size="11.5" fill="#334155">凭证：app_id + app_secret（先建一个飞书应用）</text>
+  <text x="630" y="436" font-size="11.5" fill="#334155">SDK（lark-oapi）守专线，断线自动重连</text>
+  <text x="630" y="454" font-size="11.5" font-weight="700" fill="#15803D">无需公网 IP，家用网络就能跑</text>
+
+  <!-- ===== 底部汇合条 ===== -->
+  <rect x="180" y="510" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="532" text-anchor="middle" font-size="14" fill="#334155">殊途同归——两条路都把远方的新消息变成进程里的一次函数调用，汇进同一个 parse_inbound：</text>
+  <text x="580" y="554" text-anchor="middle" font-size="14" fill="#334155">接入换了姿势，<tspan font-weight="700">登记簿一格没变</tspan>，Agent 循环一行不改。</text>
+</svg>

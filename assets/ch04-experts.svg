@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="s4Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="s4Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 背景 ===== -->
+  <rect width="1200" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1160" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="48" width="1060" height="62" rx="12" fill="url(#s4Banner)"/>
+  <text x="600" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">第 4 章 · 专家 Experts</text>
+  <text x="600" y="136" text-anchor="middle" font-size="17" fill="#64748B">一张 manifest 卡 · 四样东西换出一位专家</text>
+
+  <!-- ===== 同一个模型 ===== -->
+  <rect x="90" y="240" width="240" height="110" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="210" y="286" text-anchor="middle" font-size="19" font-weight="700" fill="#1D4ED8">同一个模型</text>
+  <text x="210" y="316" text-anchor="middle" font-size="14" fill="#64748B">同一颗「脑子」</text>
+
+  <line x1="330" y1="275" x2="466" y2="212" stroke="#64748B" stroke-width="2.5" marker-end="url(#s4Gray)"/>
+  <line x1="330" y1="315" x2="466" y2="378" stroke="#64748B" stroke-width="2.5" marker-end="url(#s4Gray)"/>
+  <text x="382" y="228" text-anchor="middle" font-size="13" fill="#64748B">戴上营养师卡</text>
+  <text x="382" y="374" text-anchor="middle" font-size="13" fill="#64748B">戴上博主卡</text>
+
+  <!-- ===== 两张卡 ===== -->
+  <rect x="474" y="140" width="330" height="150" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="639" y="172" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">营养师卡 · 小蔬</text>
+  <text x="639" y="200" text-anchor="middle" font-size="13.5" fill="#334155">人设：严谨、只给量化建议</text>
+  <text x="639" y="226" text-anchor="middle" font-size="13.5" fill="#334155">工具：lookup_calorie</text>
+  <text x="639" y="252" text-anchor="middle" font-size="13.5" fill="#334155">开场白：告诉我你的身高体重…</text>
+  <text x="639" y="278" text-anchor="middle" font-size="12" fill="#64748B">名字 · 人设 · 工具 · 开场白</text>
+
+  <rect x="474" y="330" width="330" height="150" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="639" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">博主卡 · 阿飞</text>
+  <text x="639" y="390" text-anchor="middle" font-size="13.5" fill="#334155">人设：幽默、爱讲段子</text>
+  <text x="639" y="416" text-anchor="middle" font-size="13.5" fill="#334155">工具：（无，纯聊）</text>
+  <text x="639" y="442" text-anchor="middle" font-size="13.5" fill="#334155">开场白：今天想去哪儿浪？</text>
+  <text x="639" y="468" text-anchor="middle" font-size="12" fill="#64748B">名字 · 人设 · 工具 · 开场白</text>
+
+  <line x1="804" y1="215" x2="900" y2="215" stroke="#64748B" stroke-width="2.5" marker-end="url(#s4Gray)"/>
+  <line x1="804" y1="405" x2="900" y2="405" stroke="#64748B" stroke-width="2.5" marker-end="url(#s4Gray)"/>
+
+  <!-- ===== 实例化后的专家 ===== -->
+  <rect x="908" y="170" width="222" height="90" rx="34" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1019" y="208" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">严谨营养师</text>
+  <text x="1019" y="236" text-anchor="middle" font-size="13" fill="#16A34A">先查热量再说话</text>
+
+  <rect x="908" y="360" width="222" height="90" rx="34" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1019" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">幽默旅行博主</text>
+  <text x="1019" y="426" text-anchor="middle" font-size="13" fill="#16A34A">段子开场，直接聊</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="220" y="494" width="760" height="42" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="600" y="521" text-anchor="middle" font-size="15" fill="#334155">专家不是另一个模型，而是同一模型的另一份配置</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="wio1Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="wio1Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="wio1Orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#wio1Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">四层大楼与四颗外脑 —— Octop 全平台地图</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">依赖单向向下；城管规矩，外脑管专业</text>
+
+  <!-- ===== 入口（左列） ===== -->
+  <rect x="100" y="170" width="230" height="60" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="215" y="196" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">入口 · 网页控制台 / CLI</text>
+  <text x="215" y="218" text-anchor="middle" font-size="12" fill="#334155">城里城外都能办事</text>
+
+  <rect x="100" y="250" width="230" height="60" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="215" y="276" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">入口 · IM 通道</text>
+  <text x="215" y="298" text-anchor="middle" font-size="12" fill="#334155">飞书 · 钉钉 · QQ · 微信</text>
+
+  <rect x="100" y="330" width="230" height="60" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="215" y="356" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">入口 · 定时任务</text>
+  <text x="215" y="378" text-anchor="middle" font-size="12" fill="#334155">闹钟一响，城里自己忙起来</text>
+
+  <!-- ===== 主楼三层（中列） ===== -->
+  <rect x="430" y="190" width="280" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="570" y="222" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">接口层</text>
+  <text x="570" y="248" text-anchor="middle" font-size="12.5" fill="#334155">收请求 · 验身份 · 发响应</text>
+
+  <rect x="430" y="310" width="280" height="100" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="570" y="340" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">业务层</text>
+  <text x="570" y="364" text-anchor="middle" font-size="12.5" fill="#334155">专家 · 通道 · 知识库 · 技能</text>
+  <text x="570" y="386" text-anchor="middle" font-size="12.5" fill="#334155">连接器 · 定时任务——规矩都在这</text>
+
+  <rect x="430" y="450" width="280" height="80" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="570" y="482" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">数据层</text>
+  <text x="570" y="508" text-anchor="middle" font-size="12.5" fill="#15803D">SQLite（默认）/ PostgreSQL —— 唯一账本</text>
+
+  <!-- 入口 → 接口层 -->
+  <path d="M330 200 H424" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wio1Blue)"/>
+  <path d="M330 280 H370 V222 H424" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wio1Blue)"/>
+  <path d="M330 360 H390 V242 H424" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wio1Blue)"/>
+  <!-- 接口层 → 业务层 → 数据层 -->
+  <line x1="570" y1="270" x2="570" y2="304" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wio1Blue)"/>
+  <line x1="570" y1="410" x2="570" y2="444" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wio1Blue)"/>
+
+  <!-- ===== 四颗外脑（右列） ===== -->
+  <rect x="820" y="170" width="270" height="72" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="955" y="198" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑一 · octop-harness</text>
+  <text x="955" y="222" text-anchor="middle" font-size="12" fill="#9A3412">智能体运行时：循环 · 工具 · 技能</text>
+
+  <rect x="820" y="262" width="270" height="72" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="955" y="290" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑二 · octop-gateway</text>
+  <text x="955" y="314" text-anchor="middle" font-size="12" fill="#9A3412">IM 协议桥：连接 · 收发包 · 去重</text>
+
+  <rect x="820" y="354" width="270" height="72" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="955" y="382" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑三 · octop-memory</text>
+  <text x="955" y="406" text-anchor="middle" font-size="12" fill="#9A3412">分层记忆与全文检索</text>
+
+  <rect x="820" y="446" width="270" height="72" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="955" y="474" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">外脑四 · octop-browser</text>
+  <text x="955" y="498" text-anchor="middle" font-size="12" fill="#9A3412">CDP 浏览器自动化</text>
+
+  <!-- 业务层 → 外脑 -->
+  <path d="M710 330 H760 V206 H814" fill="none" stroke="#F97316" stroke-width="2.5" marker-end="url(#wio1Orange)"/>
+  <path d="M710 348 H780 V298 H814" fill="none" stroke="#F97316" stroke-width="2.5" marker-end="url(#wio1Orange)"/>
+  <path d="M710 366 H780 V390 H814" fill="none" stroke="#F97316" stroke-width="2.5" marker-end="url(#wio1Orange)"/>
+  <path d="M710 384 H760 V482 H814" fill="none" stroke="#F97316" stroke-width="2.5" marker-end="url(#wio1Orange)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="588" width="800" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="610" text-anchor="middle" font-size="13" fill="#334155">业务层永远不会反过来指挥接口层——这条纪律让控制台、CLI、测试脚本可以各活各的</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ch6Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ch6Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ch6Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Octop 的三条委派通道</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">主 agent 按需选择：从哪里找到要外派的那个人</text>
+
+  <!-- ===== 主 agent ===== -->
+  <rect x="110" y="170" width="240" height="220" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="230" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#C2410C">主 agent</text>
+  <text x="230" y="292" text-anchor="middle" font-size="13.5" fill="#9A3412">上下文是稀缺的主屋</text>
+  <text x="230" y="318" text-anchor="middle" font-size="12.5" fill="#9A3412">按需挑一条通道外派</text>
+
+  <line x1="350" y1="212" x2="452" y2="182" stroke="#64748B" stroke-width="2.5" marker-end="url(#ch6Gray)"/>
+  <line x1="350" y1="280" x2="452" y2="280" stroke="#64748B" stroke-width="2.5" marker-end="url(#ch6Gray)"/>
+  <line x1="350" y1="348" x2="452" y2="378" stroke="#64748B" stroke-width="2.5" marker-end="url(#ch6Gray)"/>
+
+  <text x="402" y="170" text-anchor="middle" font-size="12.5" fill="#64748B">进程内 · 原生专家</text>
+  <text x="395" y="270" text-anchor="middle" font-size="12.5" fill="#64748B">跨进程 · ACP</text>
+  <text x="402" y="404" text-anchor="middle" font-size="12.5" fill="#64748B">要找的是另一位专家</text>
+
+  <!-- ===== 通道一 ===== -->
+  <rect x="460" y="140" width="640" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="486" y="174" font-size="15.5" font-weight="700" fill="#1D4ED8">通道一 · 子智能体目录（Catalog）</text>
+  <text x="486" y="202" font-size="13" fill="#334155">数百份 markdown 岗位说明书，按语种与工种分目录存放，</text>
+  <text x="486" y="224" font-size="13" fill="#64748B">服务启动时扫描进内存目录——挑人，就是挑一份说明书。</text>
+
+  <!-- ===== 通道二 ===== -->
+  <rect x="460" y="252" width="640" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="486" y="286" font-size="15.5" font-weight="700" fill="#1D4ED8">通道二 · 托管 runner 的本地子智能体</text>
+  <text x="486" y="314" font-size="13" fill="#334155">runner 在自己的 agents 目录养人；用户写 @名字，</text>
+  <text x="486" y="336" font-size="13" fill="#64748B">Octop 注入「委派便签」，委派由 runner 在自己的世界里完成。</text>
+
+  <!-- ===== 通道三 ===== -->
+  <rect x="460" y="364" width="640" height="96" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="486" y="398" font-size="15.5" font-weight="700" fill="#15803D">通道三 · 回环 MCP：ask_agent</text>
+  <text x="486" y="426" font-size="13" fill="#334155">agent_list（能找谁）+ ask_agent（问什么）；范围凭证封着</text>
+  <text x="486" y="448" font-size="13" fill="#16A34A">「哪个用户、哪个专家、哪条会话」，只回传一行结论。</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="478" width="800" height="40" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="504" text-anchor="middle" font-size="14.5" fill="#334155">无论哪条通道，拆开包装都是同一件事：<tspan font-weight="700">一间空屋子，一张纸条进，一张纸条出</tspan></text>
+</svg>

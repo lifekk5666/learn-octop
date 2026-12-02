@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ppBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ppGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+    <marker id="ppBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ppBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Octop 把「换帽子」工程化成了一条流水线</text>
+
+  <!-- ===== 上排：从模板到运行 ===== -->
+  <rect x="80" y="140" width="230" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="195" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">模板库</text>
+  <text x="195" y="210" text-anchor="middle" font-size="12.5" fill="#64748B">manifest + 人设 + 技能</text>
+
+  <line x1="310" y1="188" x2="348" y2="188" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <rect x="354" y="140" width="230" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="469" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">专家目录</text>
+  <text x="469" y="210" text-anchor="middle" font-size="12.5" fill="#64748B">启动时扫描，装订成卡</text>
+
+  <line x1="584" y1="188" x2="622" y2="188" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <rect x="628" y="140" width="230" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="743" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">创建管道</text>
+  <text x="743" y="210" text-anchor="middle" font-size="12.5" fill="#64748B">组装规格 · 种工作区</text>
+
+  <line x1="858" y1="188" x2="896" y2="188" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <rect x="902" y="140" width="220" height="96" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1012" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">运行中的 agent</text>
+  <text x="1012" y="210" text-anchor="middle" font-size="12.5" fill="#16A34A">第 2 章的循环披上人设</text>
+
+  <!-- 下行箭头 -->
+  <path d="M 1012,236 C 1012,300 850,290 780,330" fill="none" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <!-- ===== 下排：发布与回流 ===== -->
+  <rect x="562" y="334" width="220" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="672" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">发布快照</text>
+  <text x="672" y="404" text-anchor="middle" font-size="12.5" fill="#9A3412">排除会话与密钥</text>
+
+  <line x1="562" y1="382" x2="524" y2="382" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <rect x="296" y="334" width="220" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="406" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">专家市场</text>
+  <text x="406" y="404" text-anchor="middle" font-size="12.5" fill="#9A3412">远端包归一 · 生成欢迎语</text>
+
+  <line x1="296" y1="382" x2="258" y2="382" stroke="#64748B" stroke-width="2.5" marker-end="url(#ppGray)"/>
+
+  <rect x="30" y="334" width="220" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="140" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">安装</text>
+  <text x="140" y="404" text-anchor="middle" font-size="12.5" fill="#9A3412">拿到同一张卡</text>
+
+  <!-- 回流：安装 → 创建管道（从顶部绕行，不压节点） -->
+  <path d="M 140,330 C 140,105 480,80 726,132" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#ppBlue)"/>
+  <text x="430" y="112" text-anchor="middle" font-size="13.5" fill="#1D4ED8">回到创建管道，走同样的组装线</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="466" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="494" text-anchor="middle" font-size="15" fill="#334155">无论哪一环，专家始终只是同一模型的另一份配置 —— <tspan font-weight="700">没有新模型，只有新帽子</tspan></text>
+</svg>

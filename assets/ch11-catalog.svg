@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ct11Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ct11Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ct11Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Octop 的连接器 —— 目录 + 插头形态</text>
+
+  <!-- ===== 目录 ===== -->
+  <rect x="90" y="140" width="240" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="210" y="176" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">目录里选一种</text>
+  <text x="210" y="202" text-anchor="middle" font-size="12.5" fill="#64748B">30 种内置连接器</text>
+  <text x="210" y="228" text-anchor="middle" font-size="12.5" fill="#64748B">八种认证方式 · 填几个框</text>
+
+  <rect x="380" y="140" width="240" height="120" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="500" y="176" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">填凭据 + 试探针</text>
+  <text x="500" y="202" text-anchor="middle" font-size="12.5" fill="#9A3412">先真连一次再入库</text>
+  <text x="500" y="228" text-anchor="middle" font-size="12.5" fill="#9A3412">不给模型一张假菜单</text>
+
+  <rect x="670" y="140" width="200" height="120" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="770" y="176" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">builder 拼装</text>
+  <text x="770" y="202" text-anchor="middle" font-size="12.5" fill="#9A3412">agent 启动时，实例</text>
+  <text x="770" y="228" text-anchor="middle" font-size="12.5" fill="#9A3412">→ MCP 服务配置</text>
+
+  <rect x="920" y="140" width="160" height="120" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1000" y="176" text-anchor="middle" font-size="15" font-weight="700" fill="#15803D">注入工具表</text>
+  <text x="1000" y="202" text-anchor="middle" font-size="12.5" fill="#16A34A">接入的多，</text>
+  <text x="1000" y="228" text-anchor="middle" font-size="12.5" fill="#16A34A">露出的少</text>
+
+  <line x1="330" y1="200" x2="374" y2="200" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+  <line x1="620" y1="200" x2="664" y2="200" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+  <line x1="870" y1="200" x2="914" y2="200" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+
+  <!-- ===== 三种插头 ===== -->
+  <rect x="90" y="310" width="310" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="245" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">remote · 远程直连</text>
+  <text x="245" y="372" text-anchor="middle" font-size="12.5" fill="#64748B">服务方自带 MCP 端点</text>
+  <text x="245" y="396" text-anchor="middle" font-size="12.5" fill="#94A3B8">腾讯文档 · Notion</text>
+
+  <rect x="430" y="310" width="310" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="585" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">gateway · 进程内适配</text>
+  <text x="585" y="372" text-anchor="middle" font-size="12.5" fill="#64748B">Python 适配器包成 MCP 工具</text>
+  <text x="585" y="396" text-anchor="middle" font-size="12.5" fill="#94A3B8">QQ 邮箱 · 百度地图等十余种</text>
+
+  <rect x="770" y="310" width="310" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="925" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">stdio · 子进程</text>
+  <text x="925" y="372" text-anchor="middle" font-size="12.5" fill="#64748B">拉起现成 MCP 服务对话</text>
+  <text x="925" y="396" text-anchor="middle" font-size="12.5" fill="#94A3B8">npx yuque-mcp 这类</text>
+
+  <path d="M 1000 260 C 1000 300, 245 280, 245 304" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+  <path d="M 1000 260 C 1000 300, 585 280, 585 304" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+  <path d="M 1000 260 L 925 304" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ct11Blue)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="470" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="494" text-anchor="middle" font-size="13.5" fill="#334155">三种主流插头殊途同归——模型看到的，都是工具表里的一行名字</text>
+</svg>

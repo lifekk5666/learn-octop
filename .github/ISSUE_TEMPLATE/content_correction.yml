@@ -1,0 +1,32 @@
+name: Content correction
+description: 指出正文、配图或源码对照中的错误
+title: "[content] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本仓库最重视「机制描述与上游 Octop 源码不符」的反馈。请尽量附上源码证据。
+  - type: input
+    id: chapter
+    attributes:
+      label: 章节 / 位置
+      placeholder: 例如：第 8 章 · 知识库 RAG；assets/ch08-pipeline.svg
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 哪里不对
+      description: 引用原文或描述图文不符之处
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 源码证据 / 参考链接
+      description: 若涉及上游行为，请附 TencentCloud/Octop 的文件路径与行号，或可公开访问的链接
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议改法
+      description: 可选；如果你已想好正确的表述或配图方案

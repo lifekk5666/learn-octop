@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 860" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22C55E"/>
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 背景卡片 ===== -->
+  <rect width="1160" height="860" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="820" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="60" y="48" width="1040" height="62" rx="12" fill="url(#bannerGrad)"/>
+  <text x="580" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">Agent Loop —— 一次典型运行的完整轨迹</text>
+
+  <!-- ===== 用户提问 ===== -->
+  <rect x="150" y="150" width="300" height="88" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="300" y="186" text-anchor="middle" font-size="21" font-weight="700" fill="#1D4ED8">用户提问</text>
+  <text x="300" y="216" text-anchor="middle" font-size="15" fill="#64748B">「北京今天适合跑步吗？」</text>
+
+  <line x1="300" y1="238" x2="300" y2="278" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+
+  <!-- ===== messages[] ===== -->
+  <rect x="150" y="286" width="300" height="112" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="300" y="332" text-anchor="middle" font-size="21" font-weight="700" fill="#334155" font-family="Consolas,'Courier New',monospace">messages[]</text>
+  <text x="300" y="364" text-anchor="middle" font-size="14" fill="#64748B">累积式消息列表（只有一种格式）</text>
+
+  <line x1="450" y1="342" x2="552" y2="342" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrGray)"/>
+
+  <!-- ===== 大模型 ===== -->
+  <rect x="560" y="140" width="320" height="132" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="3"/>
+  <text x="720" y="178" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">大模型（LLM）</text>
+  <line x1="596" y1="196" x2="844" y2="196" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="720" y="226" text-anchor="middle" font-size="15" fill="#475569">读取 messages[] 全部历史</text>
+  <text x="720" y="250" text-anchor="middle" font-size="15" fill="#475569">判断：要不要调工具？（拍 1）</text>
+
+  <line x1="720" y1="272" x2="720" y2="350" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrGray)"/>
+
+  <!-- ===== 判断菱形 ===== -->
+  <polygon points="720,356 850,436 720,516 590,436" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+  <text x="720" y="430" text-anchor="middle" font-size="19" font-weight="700" fill="#C2410C" font-family="Consolas,'Courier New',monospace">tool_calls</text>
+  <text x="720" y="458" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">存在？（拍 2）</text>
+
+  <!-- 否 -> 最终回答 -->
+  <line x1="850" y1="436" x2="948" y2="436" stroke="#22C55E" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+  <text x="898" y="422" text-anchor="middle" font-size="18" font-weight="700" fill="#16A34A">否</text>
+  <rect x="956" y="402" width="176" height="68" rx="34" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1044" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#15803D">最终回答</text>
+  <text x="1044" y="456" text-anchor="middle" font-size="13" fill="#16A34A">循环结束（拍 4）</text>
+
+  <!-- 是 -> 执行工具 -->
+  <line x1="720" y1="516" x2="720" y2="588" stroke="#F97316" stroke-width="2.5" marker-end="url(#arrOrange)"/>
+  <text x="738" y="558" text-anchor="middle" font-size="18" font-weight="700" fill="#EA580C">是</text>
+
+  <rect x="560" y="596" width="320" height="112" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="720" y="630" text-anchor="middle" font-size="20" font-weight="700" fill="#C2410C">执行工具（拍 3）</text>
+  <text x="720" y="660" text-anchor="middle" font-size="14" fill="#9A3412" font-family="Consolas,'Courier New',monospace">get_weather({'city': '北京'})</text>
+  <text x="720" y="686" text-anchor="middle" font-size="14" fill="#B45309">→ {晴, 18°C, 3级风}</text>
+
+  <!-- 回边：结果喂回 messages[] -->
+  <path d="M 560,652 L 300,652 L 300,404" fill="none" stroke="#F97316" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arrOrange)"/>
+  <text transform="rotate(-90 262 530)" x="262" y="530" text-anchor="middle" font-size="15" font-weight="600" fill="#EA580C">追加 tool result 到 messages[]</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="120" y="746" width="920" height="76" rx="12" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="780" text-anchor="middle" font-size="17" fill="#334155">核心：一个 <tspan font-weight="700" font-family="Consolas,'Courier New',monospace">for</tspan> 循环。模型调工具 → 执行 → 喂回 → 再问；不调工具就停。</text>
+  <text x="580" y="806" text-anchor="middle" font-size="15" fill="#64748B">本次运行：第 1 圈调用 get_weather，第 2 圈模型给出最终回答。</text>
+</svg>

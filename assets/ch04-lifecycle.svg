@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="lcBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="lcGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+    <marker id="lcOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#lcBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">从卡到对话：三步流水线，外加一条「出圈」的路</text>
+
+  <!-- ===== 主链三步 ===== -->
+  <rect x="90" y="150" width="300" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="240" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#1D4ED8">① 定义专家</text>
+  <text x="240" y="216" text-anchor="middle" font-size="13.5" fill="#64748B">一张 manifest 卡</text>
+  <text x="240" y="240" text-anchor="middle" font-size="13.5" fill="#64748B">名字 / 人设 / 工具 / 开场白</text>
+
+  <line x1="390" y1="210" x2="428" y2="210" stroke="#64748B" stroke-width="2.5" marker-end="url(#lcGray)"/>
+
+  <rect x="434" y="150" width="300" height="120" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="584" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#1D4ED8">② 实例化为 agent</text>
+  <text x="584" y="216" text-anchor="middle" font-size="13.5" fill="#64748B">人设种进专属工作区</text>
+  <text x="584" y="240" text-anchor="middle" font-size="13.5" fill="#64748B">system prompt 披上人设</text>
+
+  <line x1="734" y1="210" x2="772" y2="210" stroke="#64748B" stroke-width="2.5" marker-end="url(#lcGray)"/>
+
+  <rect x="778" y="150" width="300" height="120" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="928" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#15803D">③ 对话运行</text>
+  <text x="928" y="216" text-anchor="middle" font-size="13.5" fill="#64748B">开场白迎接用户</text>
+  <text x="928" y="240" text-anchor="middle" font-size="13.5" fill="#64748B">消息走进第 2 章的循环</text>
+
+  <!-- ===== 出圈：③ 发布 ↓ ===== -->
+  <path d="M 928,274 C 928,320 928,340 920,394" fill="none" stroke="#F97316" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#lcOrange)"/>
+  <text x="900" y="345" text-anchor="end" font-size="14" fill="#C2410C">打磨好了，可发布 ↓</text>
+
+  <!-- ===== 下排（从右到左）：发布 → 市场 → 安装 ===== -->
+  <rect x="758" y="400" width="300" height="110" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="908" y="438" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">④ 发布成快照卡</text>
+  <text x="908" y="466" text-anchor="middle" font-size="13" fill="#9A3412">带走人设与技能</text>
+  <text x="908" y="488" text-anchor="middle" font-size="13" fill="#9A3412">不带走会话与密钥</text>
+
+  <line x1="752" y1="455" x2="722" y2="455" stroke="#64748B" stroke-width="2.5" marker-end="url(#lcGray)"/>
+
+  <rect x="494" y="400" width="220" height="110" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="604" y="448" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">专家市场</text>
+  <text x="604" y="476" text-anchor="middle" font-size="13" fill="#9A3412">可浏览 · 可安装</text>
+
+  <line x1="488" y1="455" x2="458" y2="455" stroke="#64748B" stroke-width="2.5" marker-end="url(#lcGray)"/>
+
+  <rect x="150" y="400" width="300" height="110" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="300" y="438" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">别人一键安装</text>
+  <text x="300" y="466" text-anchor="middle" font-size="13" fill="#9A3412">拿到的是同一张卡</text>
+  <text x="300" y="488" text-anchor="middle" font-size="13" fill="#9A3412">走一遍同样的流水线</text>
+
+  <!-- 回流：安装 → ② -->
+  <path d="M 200,394 C 200,320 320,280 466,264" fill="none" stroke="#F97316" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#lcOrange)"/>
+  <text x="300" y="340" text-anchor="middle" font-size="13.5" fill="#C2410C">回到 ②，重新开始</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="544" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="572" text-anchor="middle" font-size="15" fill="#334155">发布不是另起炉灶，而是把实例化的流程交给下一个人</text>
+</svg>

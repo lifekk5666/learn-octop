@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="tk7Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="tk7Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="tk7Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="520" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="480" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#tk7Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一张菜单，两个后厨</text>
+
+  <!-- ===== 顾客 ===== -->
+  <rect x="80" y="200" width="200" height="110" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="180" y="242" text-anchor="middle" font-size="16.5" font-weight="700" fill="#1D4ED8">你（顾客）</text>
+  <text x="180" y="272" text-anchor="middle" font-size="13" fill="#334155">按名字点「杨枝甘露」</text>
+  <text x="180" y="294" text-anchor="middle" font-size="12.5" fill="#94A3B8">不知道它从哪来</text>
+
+  <!-- ===== 服务员 ===== -->
+  <rect x="330" y="192" width="250" height="126" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="455" y="234" text-anchor="middle" font-size="16.5" font-weight="700" fill="#C2410C">服务员</text>
+  <text x="455" y="262" text-anchor="middle" font-size="13" fill="#9A3412">递上一张菜单</text>
+  <text x="455" y="288" text-anchor="middle" font-size="13" fill="#9A3412">看名字查自己的门牌目录</text>
+  <text x="455" y="308" text-anchor="middle" font-size="12.5" fill="#94A3B8">推开正确的那扇后门</text>
+
+  <line x1="280" y1="240" x2="324" y2="240" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#tk7Blue)"/>
+  <line x1="324" y1="278" x2="284" y2="278" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#tk7Gray)"/>
+  <text x="302" y="228" text-anchor="middle" font-size="12" fill="#64748B">菜单</text>
+  <text x="302" y="300" text-anchor="middle" font-size="12" fill="#64748B">甜品送到</text>
+
+  <line x1="580" y1="222" x2="662" y2="192" stroke="#64748B" stroke-width="2.5" marker-end="url(#tk7Gray)"/>
+  <line x1="580" y1="288" x2="662" y2="318" stroke="#64748B" stroke-width="2.5" marker-end="url(#tk7Gray)"/>
+
+  <!-- ===== 两扇后门 ===== -->
+  <rect x="670" y="150" width="400" height="86" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="870" y="184" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D4ED8">左门 · 本店灶台（内置）</text>
+  <text x="870" y="212" text-anchor="middle" font-size="13" fill="#64748B">番茄牛腩饭 · 本店现做，进程内直接执行</text>
+
+  <rect x="670" y="262" width="400" height="86" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="870" y="296" text-anchor="middle" font-size="15.5" font-weight="700" fill="#15803D">右门 · 隔壁蛋糕店（外部）</text>
+  <text x="870" y="324" text-anchor="middle" font-size="13" fill="#64748B">杨枝甘露 · 跨进程配送，走约定的订单流程</text>
+
+  <!-- ===== 菜单小卡 ===== -->
+  <rect x="180" y="366" width="800" height="56" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="580" y="390" text-anchor="middle" font-size="13.5" fill="#334155">菜单上没有菜，只有菜名和一句话介绍——<tspan font-weight="700">菜单不写每道菜走哪扇门</tspan>，</text>
+  <text x="580" y="412" text-anchor="middle" font-size="13.5" fill="#334155">那是服务员（分发路由表）的目录，不是你的。</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="444" width="800" height="36" rx="8" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="580" y="468" text-anchor="middle" font-size="13.5" fill="#334155">你能点到，仅仅因为菜单上写了这个名字</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="pl8Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="pl8Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="pl8Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="520" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="480" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#pl8Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Octop 的检索流水线 —— 从用户提问到命中资料</text>
+
+  <!-- ===== 主链 ===== -->
+  <rect x="80" y="200" width="180" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="170" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">用户提问</text>
+  <text x="170" y="268" text-anchor="middle" font-size="12.5" fill="#64748B">选定要查的知识库</text>
+
+  <rect x="300" y="200" width="180" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="390" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">KnowledgeScope</text>
+  <text x="390" y="268" text-anchor="middle" font-size="12.5" fill="#64748B">谁在问 · 能看哪些库</text>
+
+  <rect x="520" y="200" width="180" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="610" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">凭据令牌</text>
+  <text x="610" y="268" text-anchor="middle" font-size="12.5" fill="#9A3412">打包进 MCP 地址</text>
+
+  <rect x="740" y="200" width="180" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="830" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">octop-knowledge</text>
+  <text x="830" y="260" text-anchor="middle" font-size="12.5" fill="#9A3412">每回合挂载的回环服务</text>
+  <text x="830" y="282" text-anchor="middle" font-size="12.5" fill="#94A3B8">search_knowledge</text>
+
+  <rect x="960" y="200" width="140" height="96" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="1030" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#15803D">命中资料</text>
+  <text x="1030" y="268" text-anchor="middle" font-size="12.5" fill="#16A34A">拼进专家 prompt</text>
+
+  <line x1="260" y1="248" x2="294" y2="248" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl8Blue)"/>
+  <line x1="480" y1="248" x2="514" y2="248" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl8Blue)"/>
+  <line x1="700" y1="248" x2="734" y2="248" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl8Blue)"/>
+  <line x1="920" y1="248" x2="954" y2="248" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl8Blue)"/>
+
+  <!-- ===== 检索流水线细节 ===== -->
+  <rect x="300" y="356" width="620" height="80" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="610" y="388" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">检索流水线：可见范围隔离 · top-k · 引用标注（库名 / 文件名 / 第几块）</text>
+  <text x="610" y="414" text-anchor="middle" font-size="12.5" fill="#64748B">可选增强：rerank 重排 · 知识图谱 · 字符预算——坏了就退回普通向量检索</text>
+
+  <path d="M 830 296 C 830 322, 780 336, 740 350" fill="none" stroke="#64748B" stroke-width="2.5" marker-end="url(#pl8Gray)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="452" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="476" text-anchor="middle" font-size="13.5" fill="#334155">范围隔离是第一道闸——私有库再怎么被指定，也检不出别人的内容</text>
+</svg>

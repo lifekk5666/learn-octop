@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="tr4Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="760" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="720" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#tr4Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 同一个问题，两顶帽子</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">问题：「晚饭吃一顿麻辣火锅怎么样？」</text>
+
+  <!-- ===== 专家一：小蔬 ===== -->
+  <rect x="90" y="156" width="980" height="240" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="120" y="194" font-size="17" font-weight="700" fill="#1D4ED8">=== 专家 小蔬 · 严谨的营养师 ===</text>
+  <text x="120" y="226" font-size="13.5" fill="#64748B">开场白：你好，我是小蔬。告诉我你的身高、体重与饮食目标，我会给出可执行的数字。</text>
+  <text x="120" y="256" font-size="13.5" fill="#334155">用户：晚饭吃一顿麻辣火锅怎么样？</text>
+  <text x="120" y="288" font-size="13.5" fill="#C2410C">  [第1步] 小蔬 调用 lookup_calorie({'dish': '麻辣火锅'})</text>
+  <text x="120" y="312" font-size="13.5" fill="#C2410C">  [第1步] 工具返回 {'dish': '麻辣火锅', 'kcal': 550}</text>
+  <text x="120" y="344" font-size="13.5" fill="#334155">小蔬：一顿麻辣火锅约 550 千卡起，加上蘸料和饮品常超过 800 千卡，钠含量也偏高。</text>
+  <text x="120" y="368" font-size="13.5" fill="#334155">      建议搭配清汤锅底并控制频次。如需个体化方案，请咨询专业医师。</text>
+  <rect x="840" y="170" width="210" height="34" rx="17" fill="#FFFFFF" stroke="#22C55E" stroke-width="2"/>
+  <text x="945" y="193" text-anchor="middle" font-size="13" fill="#15803D">✓ 先查热量再说话</text>
+
+  <!-- ===== 专家二：阿飞 ===== -->
+  <rect x="90" y="420" width="980" height="200" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="120" y="458" font-size="17" font-weight="700" fill="#C2410C">=== 专家 阿飞 · 幽默的旅行博主 ===</text>
+  <text x="120" y="490" font-size="13.5" fill="#64748B">开场白：哈喽！我是阿飞，一个用胃丈量世界的男人。今天想去哪儿浪？</text>
+  <text x="120" y="520" font-size="13.5" fill="#334155">用户：晚饭吃一顿麻辣火锅怎么样？</text>
+  <text x="120" y="552" font-size="13.5" fill="#334155">阿飞：这还用问？火锅不是晚饭，是一场小型旅行——锅一开，你就已经坐在嘉陵江边了。</text>
+  <text x="120" y="576" font-size="13.5" fill="#334155">      所以换个问法：下一站，想不想去重庆涮一顿原版的？</text>
+  <rect x="840" y="434" width="210" height="34" rx="17" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+  <text x="945" y="457" text-anchor="middle" font-size="13" fill="#C2410C">✗ 没有工具，直接开聊</text>
+
+  <!-- ===== 差异对比条 ===== -->
+  <rect x="180" y="644" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="672" text-anchor="middle" font-size="15" fill="#334155">同一个模型、同一个问题：连「用不用工具」都由卡决定</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="280" y="700" width="600" height="26" rx="8" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="580" y="718" text-anchor="middle" font-size="13" fill="#64748B">差别不是模型，是卡</text>
+</svg>

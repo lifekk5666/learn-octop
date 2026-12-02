@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ph8Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ph8Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="ph8Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ph8Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">RAG 的两个阶段 —— 入库与检索</text>
+
+  <!-- ===== 阶段一 ===== -->
+  <rect x="60" y="120" width="500" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="310" y="149" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1D4ED8">阶段一 · 入库（离线做一次，慢一点无所谓）</text>
+
+  <rect x="80" y="190" width="200" height="76" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="180" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">文档</text>
+  <text x="180" y="248" text-anchor="middle" font-size="12.5" fill="#64748B">PDF · Markdown · 网页</text>
+
+  <rect x="330" y="190" width="200" height="76" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="430" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">切块</text>
+  <text x="430" y="248" text-anchor="middle" font-size="12.5" fill="#64748B">把长文切成知识块</text>
+
+  <line x1="280" y1="228" x2="324" y2="228" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+
+  <rect x="80" y="296" width="200" height="76" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="180" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">embedding</text>
+  <text x="180" y="354" text-anchor="middle" font-size="12.5" fill="#9A3412">每块变成一个向量</text>
+
+  <rect x="330" y="296" width="200" height="76" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="430" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#15803D">向量库</text>
+  <text x="430" y="354" text-anchor="middle" font-size="12.5" fill="#16A34A">向量与原文一起存</text>
+
+  <path d="M 430 266 L 430 290" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+  <path d="M 280 334 L 324 334" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+
+  <!-- ===== 阶段二 ===== -->
+  <rect x="600" y="120" width="500" height="44" rx="10" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="850" y="149" text-anchor="middle" font-size="15.5" font-weight="700" fill="#15803D">阶段二 · 检索（每次提问都跑，必须快）</text>
+
+  <rect x="620" y="190" width="200" height="76" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="720" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">问题</text>
+  <text x="720" y="248" text-anchor="middle" font-size="12.5" fill="#64748B">用户的提问</text>
+
+  <rect x="870" y="190" width="200" height="76" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="970" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">embedding</text>
+  <text x="970" y="248" text-anchor="middle" font-size="12.5" fill="#9A3412">必须用同一个向量模型</text>
+
+  <line x1="820" y1="228" x2="864" y2="228" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+
+  <rect x="870" y="296" width="200" height="76" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="970" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">相似度排序</text>
+  <text x="970" y="354" text-anchor="middle" font-size="12.5" fill="#64748B">余弦相似度取 top-k</text>
+
+  <rect x="620" y="296" width="200" height="76" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="720" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">拼进 prompt</text>
+  <text x="720" y="354" text-anchor="middle" font-size="12.5" fill="#64748B">资料垫在问题下面</text>
+
+  <path d="M 970 266 L 970 290" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+  <path d="M 864 334 L 824 334" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+
+  <rect x="620" y="404" width="200" height="76" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="720" y="436" text-anchor="middle" font-size="14" font-weight="700" fill="#15803D">LLM 回答</text>
+  <text x="720" y="462" text-anchor="middle" font-size="12.5" fill="#16A34A">拿着资料说话</text>
+
+  <path d="M 720 372 L 720 398" fill="none" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#ph8Blue)"/>
+
+  <!-- ===== 两阶段之间的连接 ===== -->
+  <path d="M 430 372 C 430 500, 940 510, 968 378" fill="none" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ph8Gray)"/>
+  <text x="700" y="502" text-anchor="middle" font-size="13" fill="#64748B">向量库等着被查</text>
+
+  <!-- ===== 要点框 ===== -->
+  <rect x="180" y="510" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="534" text-anchor="middle" font-size="14.5" fill="#334155">两个阶段被同一个动作串起来：<tspan font-weight="700">embedding——把一段文字变成一串浮点数</tspan>，</text>
+  <text x="580" y="556" text-anchor="middle" font-size="14.5" fill="#334155">语义相近的文字，向量方向也相近；「相似度检索」就是比较向量夹角的余弦值</text>
+</svg>

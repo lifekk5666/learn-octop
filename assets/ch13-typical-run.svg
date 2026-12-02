@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run13Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="700" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="660" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run13Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 脚本当宿主，opencode 当 runner</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">一百来行，真去指挥本机装好的 opencode；权限处回车即允许</text>
+
+  <!-- 拉起与立项 -->
+  <rect x="90" y="156" width="980" height="136" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="176" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="200" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">拉起与立项</text>
+  <text x="280" y="192" font-size="13.5" fill="#334155">[宿主] 启动 opencode acp —— 一根 stdin/stdout 的管子</text>
+  <text x="280" y="220" font-size="13.5" fill="#334155">[宿主] initialize → 握手成功：OpenCode 1.14.22</text>
+  <text x="280" y="248" font-size="13.5" fill="#334155">[宿主] session/new → 立项成功：ses_9f3c1a…</text>
+  <text x="280" y="274" font-size="12" fill="#1D4ED8">协议版本报 1；客户端能力全报 False，opencode 就不派读写文件的活</text>
+
+  <!-- 干活与请示 -->
+  <rect x="90" y="312" width="980" height="190" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="332" width="150" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="185" y="356" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">干活与请示</text>
+  <text x="280" y="348" font-size="13.5" fill="#334155">用户：看看当前目录里有哪些文件，用一句话告诉我。</text>
+  <text x="280" y="376" font-size="13.5" fill="#334155">[工具] bash —— pending</text>
+  <text x="280" y="404" font-size="13.5" fill="#334155">[请示] 想执行：bash</text>
+  <text x="280" y="432" font-size="13.5" fill="#334155" xml:space="preserve">   1) 允许一次      2) 这次不行      选一个（回车 = 1）：</text>
+  <text x="280" y="460" font-size="13.5" fill="#334155">[工具] bash —— completed</text>
+  <text x="280" y="484" font-size="12" fill="#C2410C">请示是反向请求：opencode 带 id 来问，宿主回同编号的 result</text>
+
+  <!-- 收尾 -->
+  <rect x="90" y="520" width="980" height="88" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <rect x="110" y="540" width="150" height="36" rx="18" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="185" y="564" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">收尾</text>
+  <text x="280" y="556" font-size="13.5" fill="#334155">这个目录里有 4 个文件：ch13_open.py、README.md 等。</text>
+  <text x="280" y="584" font-size="13.5" fill="#334155">[宿主] 回合结束：end_turn</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="150" y="628" width="860" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="652" text-anchor="middle" font-size="13.5" fill="#334155">换 runner 只换右边那个盒子——宿主这一百来行一个字不用改</text>
+</svg>

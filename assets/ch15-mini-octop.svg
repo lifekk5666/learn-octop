@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="mo15Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="mo15Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="mo15Green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22C55E"/>
+    </marker>
+    <marker id="mo15Orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#F97316"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#mo15Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Mini-Octop 总装图 —— 零件怎么焊成一台机器</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">一条主链从上到下；记忆走闭环，提醒走旁路</text>
+
+  <!-- ===== 主链 ===== -->
+  <rect x="100" y="150" width="200" height="70" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="200" y="180" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">① REPL 输入</text>
+  <text x="200" y="204" text-anchor="middle" font-size="12.5" fill="#334155">input() 收一行话</text>
+
+  <rect x="400" y="150" width="280" height="70" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="540" y="180" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">② 会话注册表</text>
+  <text x="540" y="204" text-anchor="middle" font-size="12.5" fill="#334155">get_or_create：查到复用，查不到开新房</text>
+
+  <rect x="820" y="150" width="240" height="70" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="940" y="180" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">③ 专家卡</text>
+  <text x="940" y="204" text-anchor="middle" font-size="12.5" fill="#334155">人设 · 工具清单 · 开场白</text>
+
+  <rect x="400" y="280" width="280" height="70" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="540" y="310" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">⑤ Agent loop</text>
+  <text x="540" y="334" text-anchor="middle" font-size="12.5" fill="#334155">四拍 while，直到最终回答</text>
+
+  <rect x="820" y="280" width="240" height="70" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="940" y="310" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">④ 工具表</text>
+  <text x="940" y="334" text-anchor="middle" font-size="12.5" fill="#334155">天气 · 便签 · 记忆检索</text>
+
+  <rect x="400" y="420" width="280" height="70" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="540" y="450" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">⑥ 记忆提炼落盘</text>
+  <text x="540" y="474" text-anchor="middle" font-size="12.5" fill="#15803D">回合后 LLM 挑事实 · 去重入库</text>
+
+  <!-- 主链箭头 -->
+  <line x1="300" y1="185" x2="394" y2="185" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#mo15Blue)"/>
+  <line x1="680" y1="185" x2="814" y2="185" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#mo15Blue)"/>
+  <line x1="940" y1="220" x2="940" y2="274" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#mo15Blue)"/>
+  <line x1="830" y1="222" x2="676" y2="274" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#mo15Blue)"/>
+  <text x="795" y="252" font-size="12" fill="#64748B">挑卡开工</text>
+  <line x1="814" y1="315" x2="686" y2="315" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#mo15Blue)"/>
+  <text x="750" y="342" text-anchor="middle" font-size="12" fill="#64748B">按卡下发 schema</text>
+  <line x1="540" y1="350" x2="540" y2="414" stroke="#22C55E" stroke-width="2.5" marker-end="url(#mo15Green)"/>
+  <text x="562" y="390" font-size="12" fill="#15803D">回合结束后</text>
+
+  <!-- ===== 记忆闭环（虚线回环） ===== -->
+  <path d="M680 455 H1090 V185 H1066" fill="none" stroke="#22C55E" stroke-width="2.5"
+        stroke-dasharray="7 5" marker-end="url(#mo15Green)"/>
+  <text x="895" y="442" text-anchor="middle" font-size="12" fill="#15803D">下轮注入：召回的事实拼进 ③ 的人设后面</text>
+
+  <!-- ===== 提醒旁路（虚线） ===== -->
+  <rect x="100" y="420" width="220" height="70" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="450" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">后台提醒线程</text>
+  <text x="210" y="474" text-anchor="middle" font-size="12.5" fill="#9A3412">每秒扫提醒表（第 12 章）</text>
+
+  <rect x="100" y="510" width="220" height="60" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="210" y="536" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">到点原样送出</text>
+  <text x="210" y="558" text-anchor="middle" font-size="12" fill="#9A3412">text 类不打扰模型</text>
+
+  <path d="M200 220 V414" fill="none" stroke="#F97316" stroke-width="2.5"
+        stroke-dasharray="7 5" marker-end="url(#mo15Orange)"/>
+  <text x="215" y="320" font-size="12" fill="#C2410C">/remind 注册</text>
+  <line x1="210" y1="490" x2="210" y2="504" stroke="#F97316" stroke-width="2.5" marker-end="url(#mo15Orange)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="588" width="800" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="610" text-anchor="middle" font-size="13" fill="#334155">零件都是前几章的老面孔——组装的意义在接线；真实 Octop 只是给每个焊点换上更结实的骨架</text>
+</svg>

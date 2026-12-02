@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 480" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="ob8Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="ob8Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="480" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="440" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#ob8Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">闭卷考试与开卷考试 —— 同一道题，两种答法</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">「我们公司的退货政策是多少天？」</text>
+
+  <!-- ===== 学生 A ===== -->
+  <rect x="90" y="160" width="440" height="180" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2.5"/>
+  <text x="310" y="200" text-anchor="middle" font-size="17" font-weight="700" fill="#64748B">学生 A · 闭卷硬答（LLM 默认）</text>
+  <text x="310" y="234" text-anchor="middle" font-size="13.5" fill="#334155">只记得课本上的通用知识</text>
+  <text x="310" y="262" text-anchor="middle" font-size="13.5" fill="#334155">公司的规定根本没学过</text>
+  <text x="310" y="294" text-anchor="middle" font-size="12.5" fill="#94A3B8">要么老实承认不会，要么现场编一个</text>
+  <text x="310" y="322" text-anchor="middle" font-size="12.5" fill="#94A3B8">措辞自信的编造</text>
+
+  <!-- ===== 学生 B ===== -->
+  <rect x="630" y="160" width="440" height="180" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="850" y="200" text-anchor="middle" font-size="17" font-weight="700" fill="#15803D">学生 B · 开卷作答（RAG）</text>
+  <text x="850" y="234" text-anchor="middle" font-size="13.5" fill="#334155">先翻到公司手册第 3 页</text>
+  <text x="850" y="262" text-anchor="middle" font-size="13.5" fill="#334155">找到「退货期 14 天」那条</text>
+  <text x="850" y="294" text-anchor="middle" font-size="12.5" fill="#16A34A">照着条款写出有出处的答案</text>
+  <text x="850" y="322" text-anchor="middle" font-size="12.5" fill="#16A34A">资料垫在题目下面，再开口</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="372" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="396" text-anchor="middle" font-size="14" fill="#334155">RAG 给模型办了一张图书证——「查资料」和「写答案」是两个独立步骤：</text>
+  <text x="580" y="418" text-anchor="middle" font-size="14" fill="#334155"><tspan font-weight="700">检索负责找，生成负责说</tspan>；生成被检索的结果增强，而非被替换</text>
+</svg>

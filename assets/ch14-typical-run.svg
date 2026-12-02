@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run14Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="700" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="660" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run14Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 同一个 agent，两种身份</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">拦不拦得住由代码决定，与模型无关</text>
+
+  <!-- 自检 -->
+  <rect x="90" y="156" width="980" height="120" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="176" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="200" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">安全层自检</text>
+  <text x="280" y="192" font-size="13.5" fill="#334155">[自检] 正常令牌：通过（sub=intern, role=member, 5 分钟有效）</text>
+  <text x="280" y="218" font-size="13.5" fill="#334155">[自检] 把载荷里的 role 改成 admin 再验：签名对不上，拒收</text>
+  <text x="280" y="244" font-size="13.5" fill="#334155">[自检] 过期令牌：拒收</text>
+
+  <!-- admin -->
+  <rect x="90" y="288" width="980" height="110" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="308" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="332" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">boss · admin</text>
+  <text x="280" y="322" font-size="13.5" fill="#334155">用户：帮我清理工作区：删掉 notes/tmp.txt。</text>
+  <text x="280" y="348" font-size="13.5" fill="#334155">[Agent] 模型想调用 delete_file{'path': 'notes/tmp.txt'} → 闸门放行（yolo 放行）</text>
+  <text x="280" y="374" font-size="13.5" fill="#334155">Agent：已删除 notes/tmp.txt，工作区现在还剩 notes/todo.txt 和 report.md。</text>
+
+  <!-- member -->
+  <rect x="90" y="410" width="980" height="120" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="430" width="150" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="185" y="454" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">intern · member</text>
+  <text x="280" y="444" font-size="13.5" fill="#334155">[Agent] 模型想调用 delete_file{'path': 'notes/tmp.txt'}</text>
+  <text x="280" y="470" font-size="13.5" fill="#334155">  [审批] intern 的 Agent 想调用 delete_file(...)，允许吗？(y/n) n</text>
+  <text x="280" y="496" font-size="13.5" fill="#334155">[Agent] 闸门拦截（人工拒绝）：把「已拒绝」塞回上下文</text>
+  <text x="280" y="522" font-size="13.5" fill="#334155">Agent：好的，删除请求被人工拒绝了——notes/tmp.txt 仍完整保留。</text>
+
+  <!-- 审计日志 -->
+  <rect x="90" y="542" width="980" height="70" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <rect x="110" y="558" width="150" height="36" rx="18" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="185" y="582" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">审计日志</text>
+  <text x="280" y="572" font-size="13.5" fill="#334155">boss     delete_file  yolo 放行</text>
+  <text x="280" y="598" font-size="13.5" fill="#334155">intern   delete_file  人工拒绝</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="628" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="652" text-anchor="middle" font-size="13.5" fill="#334155">模型输出意图，闸门裁决意图——放行和拒绝都留痕</text>
+</svg>

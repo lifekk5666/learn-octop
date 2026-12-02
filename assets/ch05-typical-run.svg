@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 780" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="tr5Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="780" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="740" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#tr5Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 派工与收口的完整轨迹</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">用户：北京今天适合跑步吗？顺便帮我推荐一顿清淡的晚饭。</text>
+
+  <!-- 第1步 派工 -->
+  <rect x="90" y="156" width="980" height="76" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="176" width="120" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="170" y="200" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">第1步 派工</text>
+  <text x="250" y="200" font-size="13.5" fill="#334155">主持人 → 天气专家：查询北京今日天气并评估能否户外跑步，附穿衣建议</text>
+
+  <!-- 第1步 成果 -->
+  <rect x="90" y="244" width="980" height="76" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <rect x="110" y="264" width="120" height="36" rx="18" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="170" y="288" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">第1步 成果</text>
+  <text x="250" y="288" font-size="13.5" fill="#334155">天气专家：晴，18°C，西北风 3 级，适合跑步。建议长袖速干衣，注意防晒…</text>
+
+  <!-- 第2步 派工 -->
+  <rect x="90" y="332" width="980" height="76" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="352" width="120" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="170" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">第2步 派工</text>
+  <text x="250" y="376" font-size="13.5" fill="#334155">主持人 → 美食专家：推荐一顿清淡易消化的晚饭，给 2-3 个家常选项</text>
+
+  <!-- 第2步 成果 -->
+  <rect x="90" y="420" width="980" height="76" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <rect x="110" y="440" width="120" height="36" rx="18" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="170" y="464" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">第2步 成果</text>
+  <text x="250" y="464" font-size="13.5" fill="#334155">美食专家：清蒸鲈鱼、山药小米粥、凉拌菠菜——跑完步补蛋白又好消化…</text>
+
+  <!-- 第3步 收口 -->
+  <rect x="90" y="508" width="980" height="150" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="110" y="528" width="140" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="180" y="552" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">第3步 汇总收口</text>
+  <text x="110" y="592" font-size="14" fill="#334155">主持人：今天北京晴，18°C，3 级风，非常适合跑步，建议穿长袖速干衣、注意防晒。</text>
+  <text x="110" y="620" font-size="14" fill="#334155">跑完步想吃清淡的：推荐清蒸鲈鱼配山药小米粥，补蛋白又易消化；</text>
+  <text x="110" y="648" font-size="14" fill="#334155">再加一道凉拌菠菜解腻。</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="680" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="708" text-anchor="middle" font-size="15" fill="#334155">派工单的措辞由主持人改写；用户原话从不下传 —— <tspan font-weight="700">星形结构，所有消息经过主持人</tspan></text>
+</svg>

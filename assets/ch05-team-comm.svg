@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 930" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="tcBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="tcSyncBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="tcAsyncBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF7EC"/>
+      <stop offset="1" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="tcWallBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <marker id="tcBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="tcGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+    <marker id="tcGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#10B981"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="930" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="890" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#tcBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="23" font-weight="700" fill="#FFFFFF">专家团内部怎么交流 —— 同步 1:1 · 异步房间 · 落到哪张表</text>
+
+  <!-- ================= 左：同步 ================= -->
+  <rect x="64" y="120" width="506" height="470" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="2"/>
+  <rect x="84" y="138" width="466" height="54" rx="12" fill="url(#tcSyncBand)" stroke="#93C5FD" stroke-width="1.8"/>
+  <text x="317" y="162" text-anchor="middle" font-size="18" font-weight="700" fill="#1D4ED8">同步 ask_agent</text>
+  <text x="317" y="183" text-anchor="middle" font-size="13" fill="#2563EB">成员互问 · 阻塞等答案 · 1:1 工具返回</text>
+
+  <rect x="104" y="214" width="150" height="48" rx="10" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="179" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">成员 A（调用方）</text>
+  <rect x="384" y="214" width="150" height="48" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="459" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">成员 B</text>
+
+  <line x1="256" y1="238" x2="384" y2="238" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#tcBlue)"/>
+  <text x="320" y="230" text-anchor="middle" font-size="12" fill="#334155">ask_agent：等答案</text>
+
+  <line x1="384" y1="298" x2="256" y2="298" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#tcGray)"/>
+  <text x="320" y="290" text-anchor="middle" font-size="12.5" fill="#334155">答案 = 工具返回值</text>
+
+  <text x="317" y="340" text-anchor="middle" font-size="13.5" fill="#334155">进上下文：<tspan font-weight="700" fill="#1D4ED8">调用方回合整段拿到答案</tspan></text>
+
+  <rect x="100" y="360" width="434" height="64" rx="12" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.6"/>
+  <text x="317" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#065F46">落库 → 成员页（自己的线程）· 不上墙</text>
+  <text x="317" y="408" text-anchor="middle" font-size="13" fill="#065F46">＋ 调用方回合里的工具结果</text>
+
+  <rect x="100" y="442" width="434" height="48" rx="10" fill="#F8FAFF" stroke="#DBEAFE" stroke-width="1.4"/>
+  <text x="317" y="472" text-anchor="middle" font-size="12.5" fill="#334155">例：天气专家当场问美食专家「跑完步多久能进食」</text>
+
+  <text x="317" y="534" text-anchor="middle" font-size="12" font-style="italic" fill="#64748B">像打电话：问一句，当场等答复</text>
+
+  <!-- ================= 右：异步 ================= -->
+  <rect x="590" y="120" width="506" height="470" rx="18" fill="#FFFFFF" stroke="#FDE3C4" stroke-width="2"/>
+  <rect x="610" y="138" width="466" height="54" rx="12" fill="url(#tcAsyncBand)" stroke="#FDBA74" stroke-width="1.8"/>
+  <text x="843" y="162" text-anchor="middle" font-size="18" font-weight="700" fill="#C2410C">异步 ask_agent（后台）</text>
+  <text x="843" y="183" text-anchor="middle" font-size="13" fill="#EA580C">投收件箱即返回 · 群聊房间</text>
+
+  <rect x="616" y="214" width="140" height="48" rx="10" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="686" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">主持人</text>
+  <rect x="934" y="214" width="140" height="48" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="1004" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">成员</text>
+
+  <rect x="792" y="196" width="110" height="34" rx="17" fill="#FFF7EC" stroke="#FDBA74" stroke-width="1.6"/>
+  <text x="847" y="218" text-anchor="middle" font-size="13" font-weight="600" fill="#C2410C">收件箱</text>
+
+  <line x1="756" y1="242" x2="934" y2="242" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#tcBlue)"/>
+  <text x="845" y="264" text-anchor="middle" font-size="11.5" fill="#334155">submit_peer：投进即返回</text>
+
+  <line x1="934" y1="300" x2="756" y2="300" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#tcGray)"/>
+  <text x="845" y="292" text-anchor="middle" font-size="12" fill="#334155">系统唤醒：只带 ≤6000 字节选</text>
+
+  <text x="843" y="340" text-anchor="middle" font-size="13.5" fill="#334155">进上下文：<tspan font-weight="700" fill="#C2410C">主持人看不到成员全文</tspan></text>
+
+  <rect x="626" y="360" width="466" height="64" rx="12" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.6"/>
+  <text x="859" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#065F46">落库 → 成员页 ＋ 房间时间线（派工型）</text>
+  <text x="859" y="408" text-anchor="middle" font-size="13" fill="#065F46">成员成果 fan-in ＋ 主持人总结一行</text>
+
+  <rect x="626" y="442" width="466" height="48" rx="10" fill="#F8FAFF" stroke="#DBEAFE" stroke-width="1.4"/>
+  <text x="859" y="471" text-anchor="middle" font-size="11.5" fill="#334155">例：房间墙依次出现「天气专家：…」「美食专家：…」「主持人：…」</text>
+
+  <text x="843" y="534" text-anchor="middle" font-size="12" font-style="italic" fill="#64748B">像发工单：派下去、先去忙、干完回话</text>
+
+  <!-- ================= 底部：墙的收录规则（实测补遗） ================= -->
+  <rect x="64" y="606" width="1032" height="240" rx="18" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+  <rect x="84" y="620" width="992" height="40" rx="10" fill="url(#tcWallBand)" stroke="#A5B4FC" stroke-width="1.8"/>
+  <text x="580" y="646" text-anchor="middle" font-size="15" font-weight="700" fill="#3730A3">实测补遗：墙（房间时间线）只收录两种内容 —— 其余都是幕后私聊</text>
+
+  <rect x="84" y="668" width="486" height="110" rx="12" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.6"/>
+  <circle cx="112" cy="690" r="9" fill="#10B981"/>
+  <path d="M107,690 l4,4 l8,-9" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <text x="128" y="695" font-size="14.5" font-weight="700" fill="#065F46">上墙：只有两张门票</text>
+  <text x="104" y="720" font-size="13" fill="#065F46">① 主持人自己说的话（含逐字转播）</text>
+  <text x="104" y="743" font-size="13" fill="#065F46">② 派工型作业回流：任务书 · 干活轨迹 · 最终汇报</text>
+  <text x="104" y="766" font-size="11.5" font-style="italic" fill="#047857">例：墙上那张「⚙ Tech Lead 决策」卡＝主持人转播的原文</text>
+
+  <rect x="590" y="668" width="486" height="110" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.6"/>
+  <circle cx="618" cy="690" r="9" fill="#EF4444"/>
+  <path d="M614,686 l8,8 M622,686 l-8,8" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <text x="634" y="695" font-size="14.5" font-weight="700" fill="#991B1B">不上墙：幕后私聊</text>
+  <text x="610" y="720" font-size="13" fill="#991B1B">成员间 sync 问答 → 只落被叫方成员页</text>
+  <text x="610" y="743" font-size="13" fill="#991B1B">主持人咨询型 async → 连成员页都没有</text>
+  <text x="610" y="766" font-size="11.5" font-style="italic" fill="#B91C1C">实测：Tech Lead 拍完 9 条决策，聊天区 0 条记录</text>
+
+  <rect x="84" y="786" width="992" height="42" rx="10" fill="#FFF7EC" stroke="#FDBA74" stroke-width="1.6"/>
+  <text x="580" y="813" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">幕后对话想被观众看见 → 唯一通路：主持人拿到答案后，逐字转播上墙</text>
+
+  <!-- 底部要点条 -->
+  <rect x="120" y="854" width="920" height="44" rx="10" fill="#EEF4FB" stroke="#C7D2FE" stroke-width="2"/>
+  <text x="580" y="882" text-anchor="middle" font-size="14.5" fill="#334155">收件箱 / 派工记账只在内存，重启即失；真正入库的是 <tspan font-weight="700" fill="#1D4ED8">thread_messages</tspan> 投影，重启后还在</text>
+</svg>

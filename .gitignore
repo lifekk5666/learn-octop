@@ -1,0 +1,38 @@
+# ---- Python（章节脚本与工具）----
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 章节脚本运行时在旁边落盘的历史/记忆文件
+*_store.json
+ch03_rooms/
+
+# ---- 本地环境与密钥（安全兜底）----
+.env
+.env.*
+!.env.example
+
+# ---- 本地日志与编辑/备份杂物 ----
+*.log
+.idea/
+.vscode/
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---- 本地运营草稿（不进入公开仓库）----
+marketing/
+
+# ---- VitePress 站点 ----
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+public/
+
+# ---- 测试 / 打包产物 ----
+.pytest_cache/
+*.egg-info/

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run12Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="700" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="660" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run12Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 一张任务表，两种命运</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">interval 跑完接着排队，date 跑完自动停用</text>
+
+  <!-- 注册 -->
+  <rect x="90" y="156" width="980" height="120" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="176" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="200" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">注册 · 2 个任务</text>
+  <text x="280" y="192" font-size="13.5" fill="#334155">已注册 2 个任务：</text>
+  <text x="280" y="218" font-size="13.5" fill="#334155">  - 贴身问候: interval:3</text>
+  <text x="280" y="244" font-size="13.5" fill="#334155">  - 一次性鼓励: date:2026-11-26 10:00:08</text>
+
+  <!-- interval 响铃 -->
+  <rect x="90" y="288" width="980" height="100" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="308" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="332" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">interval · 循环响</text>
+  <text x="280" y="322" font-size="13.5" fill="#334155">[10:00:03] 闹钟响：贴身问候（interval:3）</text>
+  <text x="280" y="348" font-size="13.5" fill="#334155">主动消息：早安！出门前看一眼今天的日程，先难后易。</text>
+  <text x="280" y="374" font-size="12" fill="#64748B">跑完算出下一拍，接着排队——每 3 秒再来一次</text>
+
+  <!-- date 响铃 -->
+  <rect x="90" y="400" width="980" height="120" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="420" width="150" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="185" y="444" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">date · 一次性</text>
+  <text x="280" y="434" font-size="13.5" fill="#334155">[10:00:08] 闹钟响：一次性鼓励（date:2026-11-26 10:00:08）</text>
+  <text x="280" y="460" font-size="13.5" fill="#334155">主动消息：把最难的那步迈出去，今天就算赢了一半。</text>
+  <text x="280" y="486" font-size="13.5" fill="#334155">[10:00:08] 一次性鼓励 是一次性任务，已自动停用</text>
+  <text x="280" y="510" font-size="12" fill="#64748B">跑完自禁，不再进入下一拍</text>
+
+  <!-- 收尾 -->
+  <rect x="90" y="532" width="980" height="80" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <rect x="110" y="552" width="150" height="36" rx="18" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="185" y="576" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">任务表最后状态</text>
+  <text x="280" y="566" font-size="13.5" fill="#334155">贴身问候: 跑了 4 次，状态 ok，仍在值班</text>
+  <text x="280" y="592" font-size="13.5" fill="#334155">一次性鼓励: 跑了 1 次，状态 ok（一次性，已停用），已停用</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="628" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="652" text-anchor="middle" font-size="13.5" fill="#334155">调度器永远只回答一个问题：现在谁到期了？</text>
+</svg>

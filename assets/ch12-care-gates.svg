@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 620" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="cgBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="cgGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="620" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="580" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题 ===== -->
+  <text x="580" y="72" text-anchor="middle" font-size="22" font-weight="700" fill="#1E40AF">主动关怀：随机挑时刻，三道闸门把住分寸</text>
+  <text x="580" y="102" text-anchor="middle" font-size="14" fill="#64748B">刻意不认钟表——免得像机器打卡</text>
+
+  <!-- ===== 起点 ===== -->
+  <rect x="90" y="140" width="240" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="210" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">随机间隔到了</text>
+  <text x="210" y="198" text-anchor="middle" font-size="12" fill="#334155">在 min~max 小时间抽一个时刻</text>
+
+  <!-- ===== 闸门一 ===== -->
+  <rect x="420" y="140" width="220" height="80" rx="40" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="530" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">闸门一 · 时段</text>
+  <text x="530" y="196" text-anchor="middle" font-size="12" fill="#9A3412">在关怀时段内？如 09:00–22:00</text>
+
+  <!-- ===== 闸门二 ===== -->
+  <rect x="730" y="140" width="220" height="80" rx="40" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="840" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">闸门二 · 忙闲</text>
+  <text x="840" y="196" text-anchor="middle" font-size="12" fill="#9A3412">专家正忙吗？忙则 15 分钟后再看</text>
+
+  <!-- ===== 闸门三 ===== -->
+  <rect x="420" y="290" width="220" height="80" rx="40" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="530" y="320" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">闸门三 · 安静</text>
+  <text x="530" y="346" text-anchor="middle" font-size="12" fill="#9A3412">用户已安静数小时？还在聊就不开口</text>
+
+  <!-- ===== 挑素材 ===== -->
+  <rect x="730" y="290" width="280" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="870" y="320" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">记忆打分挑素材</text>
+  <text x="870" y="346" text-anchor="middle" font-size="12" fill="#334155">强度 × 情绪权重 × 新近度，只挑最重一件</text>
+
+  <!-- ===== 送出 / 丢弃 ===== -->
+  <rect x="420" y="440" width="280" height="90" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="560" y="472" text-anchor="middle" font-size="14" font-weight="700" fill="#15803D">生成 ≤200 字短消息送出</text>
+  <text x="560" y="498" text-anchor="middle" font-size="12" fill="#16A34A">发送前最后一道复核</text>
+  <text x="560" y="518" text-anchor="middle" font-size="12" fill="#94A3B8">你刚好回来了 → 悄悄丢弃</text>
+
+  <!-- ===== 箭头 ===== -->
+  <line x1="330" y1="180" x2="414" y2="180" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#cgBlue)"/>
+  <line x1="640" y1="180" x2="724" y2="180" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#cgBlue)"/>
+  <line x1="840" y1="220" x2="560" y2="284" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#cgBlue)"/>
+  <text x="700" y="248" text-anchor="middle" font-size="12" fill="#64748B">不忙</text>
+  <line x1="640" y1="330" x2="724" y2="330" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#cgBlue)"/>
+  <text x="682" y="318" text-anchor="middle" font-size="12" fill="#64748B">安静了</text>
+  <line x1="870" y1="370" x2="640" y2="452" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#cgBlue)"/>
+
+  <!-- ===== 挡回虚线 ===== -->
+  <path d="M 420 350 C 330 360, 260 300, 240 226" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#cgGray)"/>
+  <text x="285" y="292" text-anchor="middle" font-size="12" fill="#64748B">还在聊：等窗口下次开启</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="552" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="576" text-anchor="middle" font-size="13.5" fill="#334155">定时任务追求「分毫不差」，主动关怀追求「恰如其分」</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="dsBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="dsBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="dsGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#dsBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次完整派工的时序 —— 星形结构</text>
+
+  <!-- ===== 参与者 ===== -->
+  <rect x="65" y="120" width="150" height="44" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="140" y="149" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">用户</text>
+  <rect x="375" y="120" width="170" height="44" rx="10" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="460" y="149" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">主持人 host</text>
+  <rect x="700" y="120" width="150" height="44" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="775" y="149" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">天气专家</text>
+  <rect x="930" y="120" width="150" height="44" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="1005" y="149" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">美食专家</text>
+
+  <!-- ===== 生命线 ===== -->
+  <g stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5 5">
+    <line x1="140" y1="164" x2="140" y2="540"/>
+    <line x1="460" y1="164" x2="460" y2="540"/>
+    <line x1="775" y1="164" x2="775" y2="540"/>
+    <line x1="1005" y1="164" x2="1005" y2="540"/>
+  </g>
+
+  <!-- ===== 消息 ===== -->
+  <line x1="140" y1="205" x2="452" y2="205" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#dsBlue)"/>
+  <text x="296" y="196" text-anchor="middle" font-size="13.5" fill="#334155">一个大问题：天气 + 晚饭</text>
+
+  <rect x="495" y="222" width="220" height="32" rx="16" fill="#FFF7EC" stroke="#F97316" stroke-width="1.8"/>
+  <text x="605" y="244" text-anchor="middle" font-size="12.5" fill="#C2410C">拆解：两件独立的事，各派各的</text>
+
+  <line x1="460" y1="280" x2="767" y2="280" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#dsBlue)"/>
+  <text x="618" y="271" text-anchor="middle" font-size="13.5" fill="#334155">任务说明书 A：查今日天气，评估能否跑步</text>
+
+  <line x1="460" y1="320" x2="997" y2="320" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#dsBlue)"/>
+  <text x="728" y="311" text-anchor="middle" font-size="13.5" fill="#334155">任务说明书 B：推荐清淡晚饭，给 2-3 个选项</text>
+
+  <line x1="775" y1="375" x2="468" y2="375" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#dsGray)"/>
+  <text x="618" y="366" text-anchor="middle" font-size="13.5" fill="#334155">晴，18 度，3 级风，适合跑步</text>
+
+  <line x1="1005" y1="420" x2="468" y2="420" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#dsGray)"/>
+  <text x="728" y="411" text-anchor="middle" font-size="13.5" fill="#334155">清蒸鲈鱼 + 小米粥，附一句理由</text>
+
+  <rect x="495" y="437" width="220" height="32" rx="16" fill="#FFF7EC" stroke="#F97316" stroke-width="1.8"/>
+  <text x="605" y="459" text-anchor="middle" font-size="12.5" fill="#C2410C">两份成果齐了，统一口径收口</text>
+
+  <line x1="460" y1="505" x2="148" y2="505" stroke="#64748B" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#dsGray)"/>
+  <text x="296" y="496" text-anchor="middle" font-size="13.5" fill="#334155">适合跑步；晚饭推荐……</text>
+
+  <!-- ===== 要点框 ===== -->
+  <rect x="180" y="556" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="584" text-anchor="middle" font-size="15" fill="#334155">成员之间从不互相说话，也不直接和用户说话 —— <tspan font-weight="700">所有消息都经过主持人</tspan></text>
+</svg>

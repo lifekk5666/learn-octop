@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 480" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="htBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="htGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="480" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="440" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#htBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">同一个模型，两顶帽子</text>
+
+  <!-- ===== 中央模型 ===== -->
+  <rect x="440" y="120" width="280" height="70" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="580" y="162" text-anchor="middle" font-size="18" font-weight="700" fill="#1D4ED8">同一个 LLM</text>
+
+  <line x1="500" y1="190" x2="330" y2="248" stroke="#64748B" stroke-width="2.5" marker-end="url(#htGray)"/>
+  <line x1="660" y1="190" x2="830" y2="248" stroke="#64748B" stroke-width="2.5" marker-end="url(#htGray)"/>
+
+  <!-- ===== 两顶帽子下的回答 ===== -->
+  <rect x="90" y="252" width="480" height="150" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="330" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">严谨营养师：先查热量，再下结论</text>
+  <text x="330" y="322" text-anchor="middle" font-size="13.5" fill="#334155">「一顿麻辣火锅约 550 千卡起，钠含量也偏高。」</text>
+  <text x="330" y="350" text-anchor="middle" font-size="13.5" fill="#334155">「建议搭配清汤锅底并控制频次。」</text>
+  <text x="330" y="384" text-anchor="middle" font-size="12.5" fill="#64748B">调用了工具 lookup_calorie</text>
+
+  <rect x="590" y="252" width="480" height="150" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="830" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">幽默旅行博主：段子开场，直接聊</text>
+  <text x="830" y="322" text-anchor="middle" font-size="13.5" fill="#334155">「火锅不是晚饭，是一场小型旅行——」</text>
+  <text x="830" y="350" text-anchor="middle" font-size="13.5" fill="#334155">「下一站，想不想去重庆涮一顿原版的？」</text>
+  <text x="830" y="384" text-anchor="middle" font-size="12.5" fill="#64748B">没有工具，靠阅历与嘴皮子</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="420" width="800" height="28" rx="8" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="1.5"/>
+  <text x="580" y="440" text-anchor="middle" font-size="13.5" fill="#334155">帽子一换，语气、工具、结论全都换了</text>
+</svg>

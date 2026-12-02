@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="fs11Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="fs11Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="fs11Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#fs11Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">从一根电线到一件工具 —— 前三步装修，后面才是日常</text>
+
+  <!-- ===== 装修三步 ===== -->
+  <rect x="80" y="140" width="200" height="96" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="180" y="176" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">① 外部 API</text>
+  <text x="180" y="202" text-anchor="middle" font-size="12" fill="#64748B">真实存在、能被</text>
+  <text x="180" y="222" text-anchor="middle" font-size="12" fill="#64748B">HTTP 调到的接口</text>
+
+  <rect x="320" y="140" width="200" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="420" y="176" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">② 写说明书 schema</text>
+  <text x="420" y="202" text-anchor="middle" font-size="12" fill="#9A3412">名字 + 干什么</text>
+  <text x="420" y="222" text-anchor="middle" font-size="12" fill="#9A3412">+ 参数怎么填</text>
+
+  <rect x="560" y="140" width="200" height="96" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="660" y="176" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">③ 连接器包装</text>
+  <text x="660" y="202" text-anchor="middle" font-size="12" fill="#9A3412">把 HTTP 调用</text>
+  <text x="660" y="222" text-anchor="middle" font-size="12" fill="#9A3412">藏进一个函数</text>
+
+  <rect x="800" y="140" width="280" height="96" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="940" y="176" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">④ 注入 agent 工具表</text>
+  <text x="940" y="202" text-anchor="middle" font-size="12" fill="#16A34A">与模型的其他工具并列</text>
+  <text x="940" y="222" text-anchor="middle" font-size="12" fill="#94A3B8">没插的电器不存在</text>
+
+  <line x1="280" y1="188" x2="314" y2="188" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#fs11Blue)"/>
+  <line x1="520" y1="188" x2="554" y2="188" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#fs11Blue)"/>
+  <line x1="760" y1="188" x2="794" y2="188" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#fs11Blue)"/>
+
+  <!-- ===== 日常两拍 ===== -->
+  <rect x="380" y="290" width="240" height="90" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="500" y="326" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">模型按需决策</text>
+  <text x="500" y="352" text-anchor="middle" font-size="12" fill="#9A3412">这个问题需要外部数据吗？</text>
+
+  <rect x="700" y="290" width="240" height="90" rx="14" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="820" y="326" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803D">真实请求 + 综合回答</text>
+  <text x="820" y="352" text-anchor="middle" font-size="12" fill="#16A34A">结果塞回上下文再开口</text>
+
+  <line x1="940" y1="236" x2="640" y2="284" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#fs11Blue)"/>
+  <line x1="700" y1="335" x2="626" y2="335" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#fs11Blue)"/>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="430" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="454" text-anchor="middle" font-size="14" fill="#334155">整个链路里，只有「按需决策」这一拍是模型说了算——</text>
+  <text x="580" y="476" text-anchor="middle" font-size="14" fill="#334155">接不接电线由你，<tspan font-weight="700">用不用电线由它</tspan></text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "name": "learn-octop-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Online book for Learn Octop (VitePress)",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lifekk5666/learn-octop.git"
+  },
+  "homepage": "https://lifekk5666.github.io/learn-octop/",
+  "bugs": {
+    "url": "https://github.com/lifekk5666/learn-octop/issues"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "predocs:dev": "node scripts/sync-public.mjs",
+    "docs:dev": "vitepress dev",
+    "predocs:build": "node scripts/sync-public.mjs",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

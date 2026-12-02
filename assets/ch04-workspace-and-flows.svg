@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1060" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="wafBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="wafBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="wafIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="wafGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22C55E"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="1060" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="1000" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#wafBanner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">专家的房间与两条流程</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">一间房间 · 新建五步 · 使用六步</text>
+
+  <!-- ===== ① 工作区 ===== -->
+  <rect x="60" y="150" width="1040" height="300" rx="14" fill="#F2F7FF" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="84" y="176" font-size="14" font-weight="700" fill="#1D4ED8">① 专家的房间 —— 工作区长什么样</text>
+
+  <rect x="90" y="190" width="980" height="232" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+
+  <rect x="112" y="206" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="197" y="229" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">AGENTS.md</text>
+  <text x="197" y="251" text-anchor="middle" font-size="9.5" fill="#334155">怎么做事 · 先问什么</text>
+
+  <rect x="298" y="206" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="383" y="229" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">USER.md</text>
+  <text x="383" y="251" text-anchor="middle" font-size="9.5" fill="#334155">关于你的长期档案</text>
+
+  <rect x="484" y="206" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="569" y="229" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">MEMORY.md</text>
+  <text x="569" y="251" text-anchor="middle" font-size="9.5" fill="#334155">强记忆：进场必读</text>
+
+  <rect x="670" y="206" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="755" y="229" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">skills/</text>
+  <text x="755" y="251" text-anchor="middle" font-size="9.5" fill="#334155">技能柜：一门手艺一门</text>
+
+  <rect x="856" y="206" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="941" y="229" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">agents/</text>
+  <text x="941" y="251" text-anchor="middle" font-size="9.5" fill="#334155">子智能体名单（第 6 章）</text>
+
+  <rect x="112" y="286" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="197" y="309" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">BOOTSTRAP.md</text>
+  <text x="197" y="331" text-anchor="middle" font-size="9.5" fill="#334155">第一次进房的仪式</text>
+
+  <rect x="298" y="286" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="383" y="309" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">PROACTIVE.md</text>
+  <text x="383" y="331" text-anchor="middle" font-size="9.5" fill="#334155">主动说话时的规矩（第 12 章）</text>
+
+  <rect x="484" y="286" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="569" y="309" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">sessions/</text>
+  <text x="569" y="331" text-anchor="middle" font-size="9.5" fill="#334155">会话流水账（.jsonl，第 3 章）</text>
+
+  <rect x="670" y="286" width="170" height="64" rx="10" fill="#EFF5FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="755" y="309" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1D4ED8">存档与记忆库</text>
+  <text x="755" y="331" text-anchor="middle" font-size="9.5" fill="#334155">checkpoints.sqlite · memory</text>
+
+  <rect x="856" y="286" width="170" height="64" rx="10" fill="#FFF7EC" stroke="#F97316" stroke-width="1.5"/>
+  <text x="941" y="309" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C2410C">.octop/manifest.json</text>
+  <text x="941" y="331" text-anchor="middle" font-size="9.5" fill="#9A3412">门牌：开场白 · 快捷卡</text>
+
+  <text x="580" y="402" text-anchor="middle" font-size="11.5" fill="#475569">其余角落：output/ 放成品，根目录保持整洁 —— 一间房 = 电脑上一个目录，备份它 = 备份这位专家</text>
+
+  <line x1="580" y1="452" x2="580" y2="460" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wafBlue)"/>
+
+  <!-- ===== ② 新建流程 ===== -->
+  <rect x="60" y="462" width="1040" height="236" rx="14" fill="#F1F4FF" stroke="#C7D2FE" stroke-width="2"/>
+  <text x="84" y="488" font-size="14" font-weight="700" fill="#4338CA">② 新建专家 —— 五步把一张卡变成一间房</text>
+
+  <rect x="84" y="504" width="180" height="140" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="110" cy="530" r="12" fill="#4F46E5"/>
+  <text x="110" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="130" y="535" font-size="11.5" font-weight="700" fill="#4338CA">填创建面板</text>
+  <text x="98" y="562" font-size="9.5" fill="#334155">选模板卡 · 勾知识库/</text>
+  <text x="98" y="578" font-size="9.5" fill="#334155">MCP/技能 · 取名字</text>
+  <text x="98" y="594" font-size="9.5" fill="#334155">POST /api/agents</text>
+  <line x1="266" y1="574" x2="284" y2="574" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#wafIndigo)"/>
+
+  <rect x="288" y="504" width="180" height="140" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="314" cy="530" r="12" fill="#4F46E5"/>
+  <text x="314" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="334" y="535" font-size="11.5" font-weight="700" fill="#4338CA">分身份与房间</text>
+  <text x="302" y="562" font-size="9.5" fill="#334155">分配 agent_id 与</text>
+  <text x="302" y="578" font-size="9.5" fill="#334155">工作区目录（受配额、</text>
+  <text x="302" y="594" font-size="9.5" fill="#334155">目录策略约束）</text>
+  <line x1="470" y1="574" x2="488" y2="574" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#wafIndigo)"/>
+
+  <rect x="492" y="504" width="180" height="140" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="518" cy="530" r="12" fill="#4F46E5"/>
+  <text x="518" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="538" y="535" font-size="11.5" font-weight="700" fill="#4338CA">种模板</text>
+  <text x="506" y="562" font-size="9.5" fill="#334155">模板库 library/&lt;id&gt;/ 的</text>
+  <text x="506" y="578" font-size="9.5" fill="#334155">人设文件与 manifest</text>
+  <text x="506" y="594" font-size="9.5" fill="#334155">拷进房间（门牌落 .octop/）</text>
+  <line x1="674" y1="574" x2="692" y2="574" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#wafIndigo)"/>
+
+  <rect x="696" y="504" width="180" height="140" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="722" cy="530" r="12" fill="#4F46E5"/>
+  <text x="722" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="742" y="535" font-size="11.5" font-weight="700" fill="#4338CA">初始化房间</text>
+  <text x="710" y="562" font-size="9.5" fill="#334155">播种 AGENTS/USER/</text>
+  <text x="710" y="578" font-size="9.5" fill="#334155">MEMORY 等 + 内置技能 +</text>
+  <text x="710" y="594" font-size="9.5" fill="#334155">子智能体 + 存档与记忆库</text>
+  <line x1="878" y1="574" x2="896" y2="574" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#wafIndigo)"/>
+
+  <rect x="900" y="504" width="180" height="140" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="926" cy="530" r="12" fill="#4F46E5"/>
+  <text x="926" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="946" y="535" font-size="11.5" font-weight="700" fill="#4338CA">启动上架</text>
+  <text x="914" y="562" font-size="9.5" fill="#334155">挂到运行时 · 登记定时</text>
+  <text x="914" y="578" font-size="9.5" fill="#334155">关怀 · 控制台专家列表</text>
+  <text x="914" y="594" font-size="9.5" fill="#334155">出现它的卡片</text>
+
+  <text x="580" y="678" text-anchor="middle" font-size="10.5" fill="#6366F1">任何一步失败都会回滚，不会留下半间房</text>
+
+  <line x1="580" y1="700" x2="580" y2="708" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#wafBlue)"/>
+
+  <!-- ===== ③ 使用流程 ===== -->
+  <rect x="60" y="710" width="1040" height="250" rx="14" fill="#F2FCF5" stroke="#BBF7D0" stroke-width="2"/>
+  <text x="84" y="736" font-size="14" font-weight="700" fill="#15803D">③ 使用专家 —— 一句话走完六步</text>
+
+  <rect x="84" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="110" cy="778" r="12" fill="#22C55E"/>
+  <text x="110" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="98" y="812" font-size="11.5" font-weight="700" fill="#15803D">消息进门</text>
+  <text x="98" y="838" font-size="9.5" fill="#334155">控制台或 IM</text>
+  <text x="98" y="854" font-size="9.5" fill="#334155">送来一句话</text>
+  <line x1="236" y1="826" x2="250" y2="826" stroke="#22C55E" stroke-width="2.5" marker-end="url(#wafGreen)"/>
+
+  <rect x="254" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="280" cy="778" r="12" fill="#22C55E"/>
+  <text x="280" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="268" y="812" font-size="11.5" font-weight="700" fill="#15803D">认人认房</text>
+  <text x="268" y="838" font-size="9.5" fill="#334155">拼四段 session_key</text>
+  <text x="268" y="854" font-size="9.5" fill="#334155">查登记簿：复用/新房</text>
+  <text x="268" y="870" font-size="9.5" fill="#334155">（第 3 章）</text>
+  <line x1="406" y1="826" x2="420" y2="826" stroke="#22C55E" stroke-width="2.5" marker-end="url(#wafGreen)"/>
+
+  <rect x="424" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="450" cy="778" r="12" fill="#22C55E"/>
+  <text x="450" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="438" y="812" font-size="11.5" font-weight="700" fill="#15803D">拼当轮原料</text>
+  <text x="438" y="838" font-size="9.5" fill="#334155">知识库 · MCP · 技能</text>
+  <text x="438" y="854" font-size="9.5" fill="#334155">按配置挂上「手」</text>
+  <line x1="576" y1="826" x2="590" y2="826" stroke="#22C55E" stroke-width="2.5" marker-end="url(#wafGreen)"/>
+
+  <rect x="594" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="620" cy="778" r="12" fill="#22C55E"/>
+  <text x="620" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="608" y="812" font-size="11.5" font-weight="700" fill="#15803D">开循环</text>
+  <text x="608" y="838" font-size="9.5" fill="#334155">原生：进程内跑循环</text>
+  <text x="608" y="854" font-size="9.5" fill="#334155">托管：交给 ACP 子进程</text>
+  <text x="608" y="870" font-size="9.5" fill="#334155">（第 2 章）</text>
+  <line x1="746" y1="826" x2="760" y2="826" stroke="#22C55E" stroke-width="2.5" marker-end="url(#wafGreen)"/>
+
+  <rect x="764" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="790" cy="778" r="12" fill="#22C55E"/>
+  <text x="790" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="778" y="812" font-size="11.5" font-weight="700" fill="#15803D">边说边记账</text>
+  <text x="778" y="838" font-size="9.5" fill="#334155">流式回话</text>
+  <text x="778" y="854" font-size="9.5" fill="#334155">流水账落盘 · 用量记账</text>
+  <line x1="916" y1="826" x2="930" y2="826" stroke="#22C55E" stroke-width="2.5" marker-end="url(#wafGreen)"/>
+
+  <rect x="934" y="752" width="150" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <circle cx="960" cy="778" r="12" fill="#22C55E"/>
+  <text x="960" y="782" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="948" y="812" font-size="11.5" font-weight="700" fill="#15803D">送达</text>
+  <text x="948" y="838" font-size="9.5" fill="#334155">控制台边生成边看</text>
+  <text x="948" y="854" font-size="9.5" fill="#334155">IM 经 gateway 推送</text>
+
+  <text x="580" y="932" text-anchor="middle" font-size="11.5" fill="#166534">房间是容器，模板是种子，登记簿是路条 —— 专家的一生就住在这三样东西里</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="140" y="974" width="880" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="994" text-anchor="middle" font-size="12" fill="#334155">新建：模板库 → 房间播种 → 上架 · 使用：进门 → 认房 → 挂手 → 循环 → 记账 → 送达</text>
+</svg>

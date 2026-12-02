@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run7Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="720" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="680" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run7Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 内置、插件、现成 MCP，外加一本技能</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">用户：现在几点了？北京今天适合跑步吗？另外读一下我的便签 note.txt，告诉我里面写了什么。</text>
+
+  <!-- 启动 -->
+  <rect x="90" y="156" width="980" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="179" width="130" height="34" rx="17" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="175" y="201" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">启动</text>
+  <text x="260" y="190" font-size="13.5" fill="#334155">插件已装载：get_weather（plugin.yaml + setup(ctx)）—— 声明上桌，函数留在进程内</text>
+  <text x="260" y="218" font-size="13.5" fill="#334155">已连接现成 MCP 服务器：secure-filesystem-server v0.2.0 —— 菜单共 16 行：内置 1 + 插件 1 + 文件工具 14；技能不上菜单，整本塞进 system</text>
+
+  <!-- 第1步 -->
+  <rect x="90" y="248" width="980" height="186" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="264" width="130" height="34" rx="17" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="175" y="286" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">第1步</text>
+  <text x="260" y="282" font-size="13.5" fill="#334155">调用 now({}) —— 路由 → 内置：第 2 章的原味函数</text>
+  <text x="260" y="310" font-size="13.5" fill="#334155">返回 {'time': '14:23'}</text>
+  <text x="260" y="342" font-size="13.5" fill="#334155">调用 get_weather({'city': '北京'}) —— 路由 → 插件：进程内函数</text>
+  <text x="260" y="370" font-size="13.5" fill="#334155">返回 {'city': '北京', 'weather': '晴', 'temp_c': 18, 'wind': '3级'}</text>
+  <text x="260" y="402" font-size="13.5" fill="#334155">调用 read_text_file({'path': '…\octop_learn_notes_…\note.txt'}) —— 路由 → 外部：现成 MCP 服务器</text>
+  <text x="260" y="424" font-size="13.5" fill="#334155">返回 周四下午三点部门例会，记得带上周报。</text>
+
+  <!-- 最终回答 -->
+  <rect x="90" y="448" width="980" height="140" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="110" y="468" width="130" height="34" rx="17" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="175" y="490" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">最终回答</text>
+  <text x="260" y="490" font-size="13.5" fill="#334155">模型不再点单 —— 四拍循环直接产出回答（结论按技能手册逐条核对）</text>
+  <text x="110" y="530" font-size="14" fill="#334155">Agent：现在是 14:23。北京今天晴，18°C，3级风——按跑步顾问手册正处在理想区间，适合跑步，</text>
+  <text x="110" y="558" font-size="14" fill="#334155">记得穿轻便透气的运动服。你的便签写着：周四下午三点部门例会，记得带上周报。</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="630" width="800" height="44" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="658" text-anchor="middle" font-size="14.5" fill="#334155">内置、插件、现成 MCP 三道菜，一本技能手册 —— <tspan font-weight="700">模型全程不知道后厨有三个</tspan></text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run6Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="760" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="720" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run6Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 用数字证明隔离是真的</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">用户：为「周末骑行」写一段公众号文案</text>
+
+  <!-- 拍1 拆解 -->
+  <rect x="90" y="156" width="980" height="70" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="174" width="130" height="34" rx="17" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="175" y="196" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">拍 1 拆解</text>
+  <text x="260" y="196" font-size="13.5" fill="#334155">主 agent 拆解：调研要点 + 扩写文案（上下文 3 条 / 152 字）</text>
+
+  <!-- 空屋子1 -->
+  <rect x="90" y="238" width="980" height="96" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="254" width="130" height="34" rx="17" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="175" y="276" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">空屋子 A</text>
+  <text x="260" y="276" font-size="13.5" fill="#334155">调研员：全新上下文从零开跑，屋里长到 498 字</text>
+  <text x="260" y="310" font-size="13.5" fill="#64748B">→ 只回传结论 126 字，空屋随即清空</text>
+
+  <!-- 空屋子2 -->
+  <rect x="90" y="346" width="980" height="96" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="362" width="130" height="34" rx="17" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="175" y="384" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">空屋子 B</text>
+  <text x="260" y="384" font-size="13.5" fill="#334155">文案手：纸条里捎上调研员结论，屋里长到 931 字</text>
+  <text x="260" y="418" font-size="13.5" fill="#64748B">→ 只回传结论 118 字，空屋随即清空</text>
+
+  <!-- 拍3 汇总 -->
+  <rect x="90" y="454" width="980" height="150" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <rect x="110" y="474" width="130" height="34" rx="17" fill="#E9F9EF" stroke="#22C55E" stroke-width="2"/>
+  <text x="175" y="496" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">拍 3 汇总</text>
+  <text x="260" y="496" font-size="13.5" fill="#334155">主 agent 汇总（上下文 5 条 / 384 字——只有两行结论）</text>
+  <text x="110" y="536" font-size="14" fill="#334155">主 agent：周末清晨，骑向城市边缘……</text>
+  <text x="110" y="576" font-size="13" fill="#64748B">主 agent 全程只发起 2 次 LLM 调用——拆解与汇总</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="640" width="800" height="56" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="664" text-anchor="middle" font-size="14.5" fill="#334155">两位子 agent 的上下文各自长到几百字，回到主屋的只有两行结论——</text>
+  <text x="580" y="686" text-anchor="middle" font-size="14.5" fill="#334155"><tspan font-weight="700">126 字和 118 字</tspan>，这就是隔离的账本</text>
+</svg>

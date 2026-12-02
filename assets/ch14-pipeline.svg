@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="pl14Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="pl14Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="640" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="600" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题 ===== -->
+  <text x="580" y="70" text-anchor="middle" font-size="22" font-weight="700" fill="#1E40AF">一次请求的安检流水线</text>
+  <text x="580" y="100" text-anchor="middle" font-size="14" fill="#64748B">危险工具想执行只有两条路——yolo 直通，或 ask 被人工点头</text>
+
+  <!-- ===== 行 1：请求 → 验令牌 ===== -->
+  <rect x="90" y="140" width="280" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="230" y="172" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">① 请求到达</text>
+  <text x="230" y="198" text-anchor="middle" font-size="12.5" fill="#334155">随身带着令牌</text>
+
+  <rect x="470" y="140" width="280" height="80" rx="40" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="610" y="172" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">② 验令牌</text>
+  <text x="610" y="198" text-anchor="middle" font-size="12.5" fill="#9A3412">HMAC 签名对得上？没过期？</text>
+
+  <rect x="880" y="140" width="180" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="970" y="172" text-anchor="middle" font-size="14.5" font-weight="700" fill="#B91C1C">拒收（401）</text>
+  <text x="970" y="198" text-anchor="middle" font-size="12.5" fill="#B91C1C">伪造或过期 → fail-closed</text>
+
+  <line x1="370" y1="180" x2="464" y2="180" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+  <line x1="750" y1="180" x2="874" y2="180" stroke="#DC2626" stroke-width="2.5" marker-end="url(#pl14Red)"/>
+  <text x="812" y="168" text-anchor="middle" font-size="12" fill="#B91C1C">对不上</text>
+
+  <!-- ===== 行 2：角色 → 想动手？ ===== -->
+  <rect x="470" y="262" width="280" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="610" y="294" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">③ 角色判定</text>
+  <text x="610" y="320" text-anchor="middle" font-size="12.5" fill="#334155">从令牌读出 admin / member</text>
+
+  <rect x="880" y="262" width="180" height="80" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="970" y="294" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1D4ED8">④ 模型想动手？</text>
+  <text x="970" y="320" text-anchor="middle" font-size="12.5" fill="#334155">只回答 → 直接回复</text>
+
+  <line x1="610" y1="220" x2="610" y2="256" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+  <text x="640" y="244" font-size="12" fill="#64748B">通过</text>
+  <line x1="750" y1="302" x2="874" y2="302" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+
+  <!-- ===== 行 3：闸门 ===== -->
+  <rect x="470" y="384" width="280" height="80" rx="40" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="610" y="416" text-anchor="middle" font-size="14.5" font-weight="700" fill="#C2410C">⑤ 权限闸门</text>
+  <text x="610" y="442" text-anchor="middle" font-size="12.5" fill="#9A3412">看角色和会话模式</text>
+
+  <rect x="120" y="504" width="200" height="70" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="220" y="532" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">yolo → 执行工具</text>
+  <text x="220" y="556" text-anchor="middle" font-size="12" fill="#16A34A">会话开了 yolo</text>
+
+  <rect x="420" y="504" width="200" height="70" rx="12" fill="#E9F9EF" stroke="#22C55E" stroke-width="2.5"/>
+  <text x="520" y="532" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803D">ask 批准 → 执行</text>
+  <text x="520" y="556" text-anchor="middle" font-size="12" fill="#16A34A">人工点头</text>
+
+  <rect x="720" y="504" width="230" height="70" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="835" y="532" text-anchor="middle" font-size="13.5" font-weight="700" fill="#B91C1C">ask 拒绝 → 塞回上下文</text>
+  <text x="835" y="556" text-anchor="middle" font-size="12" fill="#B91C1C">「已拒绝」让模型体面收尾</text>
+
+  <line x1="610" y1="342" x2="610" y2="378" stroke="#3B82F6" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+  <line x1="520" y1="464" x2="240" y2="500" stroke="#22C55E" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+  <text x="360" y="480" text-anchor="middle" font-size="12" fill="#64748B">yolo</text>
+  <line x1="610" y1="464" x2="525" y2="500" stroke="#22C55E" stroke-width="2.5" marker-end="url(#pl14Blue)"/>
+  <text x="600" y="490" text-anchor="middle" font-size="12" fill="#64748B">ask · 批准</text>
+  <line x1="700" y1="464" x2="820" y2="500" stroke="#DC2626" stroke-width="2.5" marker-end="url(#pl14Red)"/>
+  <text x="770" y="480" text-anchor="middle" font-size="12" fill="#B91C1C">ask · 拒绝</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="590" width="800" height="32" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="612" text-anchor="middle" font-size="13" fill="#334155">模型自己没有任何一条绕过闸门的小路；「拒绝」是和「成功」平级的正常出口</text>
+</svg>

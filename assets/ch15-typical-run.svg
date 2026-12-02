@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="run15Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="700" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1120" height="660" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="44" width="1020" height="54" rx="12" fill="url(#run15Banner)"/>
+  <text x="580" y="79" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">一次典型的运行 —— 多会话 · 记忆闭环 · 提醒旁路</text>
+  <text x="580" y="128" text-anchor="middle" font-size="15" fill="#64748B">换会话不失忆；提醒不走主链</text>
+
+  <!-- 启动 -->
+  <rect x="90" y="150" width="980" height="84" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="174" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="198" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">启动</text>
+  <text x="300" y="178" font-size="13.5" fill="#334155">Mini-Octop 已就绪。当前会话 thr_1 · 专家 小八</text>
+  <text x="300" y="204" font-size="13.5" fill="#334155">你好，我是小八。吩咐的事我来办，要紧的事我替你记着。</text>
+  <text x="300" y="230" font-size="13.5" fill="#64748B">输入 /help 看命令。</text>
+
+  <!-- 第一轮 -->
+  <rect x="90" y="246" width="980" height="120" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="270" width="150" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="185" y="294" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">第一轮 · thr_1</text>
+  <text x="300" y="274" font-size="13.5" fill="#334155">你：我下周去清迈旅行，不吃辣，对花生过敏</text>
+  <text x="300" y="300" font-size="13.5" fill="#334155">  [工具] add_note({'text': '用户对花生过敏，订餐需避开'})</text>
+  <text x="300" y="326" font-size="13.5" fill="#15803D">（记忆管家：本轮记下 2 条 —— 用户下周去清迈旅行 / 用户对花生过敏）</text>
+  <text x="300" y="352" font-size="13.5" fill="#334155">记下了：不吃辣、对花生过敏，行程和餐饮我都会替您留心。</text>
+
+  <!-- 第二轮 -->
+  <rect x="90" y="378" width="980" height="146" rx="12" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="110" y="402" width="210" height="36" rx="18" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="215" y="426" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">第二轮 · thr_2</text>
+  <text x="336" y="406" font-size="13.5" fill="#334155">你：/new → 已开新会话 thr_2（老会话原样保留）</text>
+  <text x="336" y="432" font-size="13.5" fill="#334155">你：帮我在清迈找家避开花生的馆子，顺便看看那边天气</text>
+  <text x="336" y="458" font-size="13.5" fill="#334155">  [工具] search_memory({'query': '清迈 花生 过敏'}) → 命中「用户对花生过敏」</text>
+  <text x="336" y="484" font-size="13.5" fill="#334155">  [工具] get_weather({'city': '清迈'})　[工具] add_note({'text': '清迈订餐避开花生'})</text>
+  <text x="336" y="510" font-size="13.5" fill="#334155">清迈今天晴，约 18°C。根据记忆您对花生过敏，订餐会避开花生酱类菜品。</text>
+
+  <!-- 提醒旁路 -->
+  <rect x="90" y="536" width="980" height="92" rx="12" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <rect x="110" y="560" width="150" height="36" rx="18" fill="#FFF7EC" stroke="#F97316" stroke-width="2"/>
+  <text x="185" y="584" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">提醒旁路</text>
+  <text x="300" y="564" font-size="13.5" fill="#334155">你：/remind 10 看一眼汤里有没有花生</text>
+  <text x="300" y="590" font-size="13.5" fill="#334155">已注册提醒：10 秒后提醒你「看一眼汤里有没有花生」。</text>
+  <text x="300" y="616" font-size="13.5" fill="#334155">[提醒] 到点了：看一眼汤里有没有花生（后台线程抢在您说话前打印）</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="180" y="644" width="800" height="36" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="580" y="668" text-anchor="middle" font-size="13.5" fill="#334155">新会话依然知道「花生过敏」——上轮提炼、这轮注入；提醒由后台线程旁路送出</text>
+</svg>

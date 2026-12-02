@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="s3Banner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="s3Gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 背景 ===== -->
+  <rect width="1200" height="560" fill="#F1F5F9"/>
+  <rect x="20" y="20" width="1160" height="520" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- ===== 标题横幅 ===== -->
+  <rect x="70" y="48" width="1060" height="62" rx="12" fill="url(#s3Banner)"/>
+  <text x="600" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">第 3 章 · 会话与多用户</text>
+  <text x="600" y="136" text-anchor="middle" font-size="17" fill="#64748B">一间房 · 一段历史 · 互不打扰</text>
+
+  <!-- ===== 登记簿 ===== -->
+  <rect x="120" y="180" width="330" height="264" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="285" y="216" text-anchor="middle" font-size="19" font-weight="700" fill="#1D4ED8">登记簿 · 会话注册表</text>
+  <text x="285" y="240" text-anchor="middle" font-size="13" fill="#64748B">session_key → thread_id（registry.json）</text>
+
+  <rect x="140" y="256" width="290" height="46" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="285" y="275" text-anchor="middle" font-size="11.5" fill="#64748B">expert-a:dashboard:u1:dm</text>
+  <text x="285" y="293" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">→ thr_5c2f8a01</text>
+  <rect x="140" y="316" width="290" height="46" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="285" y="335" text-anchor="middle" font-size="11.5" fill="#64748B">expert-a:dashboard:u2:dm</text>
+  <text x="285" y="353" text-anchor="middle" font-size="13.5" font-weight="700" fill="#C2410C">→ thr_7d91b3e2</text>
+  <rect x="140" y="376" width="290" height="46" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="285" y="395" text-anchor="middle" font-size="11.5" fill="#64748B">expert-a:dashboard:u3:dm</text>
+  <text x="285" y="413" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">→ thr_c4e05f77</text>
+
+  <!-- ===== 指向房间的箭头 ===== -->
+  <line x1="450" y1="279" x2="544" y2="244" stroke="#64748B" stroke-width="2.5" marker-end="url(#s3Gray)"/>
+  <line x1="450" y1="339" x2="544" y2="340" stroke="#64748B" stroke-width="2.5" marker-end="url(#s3Gray)"/>
+  <line x1="450" y1="399" x2="544" y2="436" stroke="#64748B" stroke-width="2.5" marker-end="url(#s3Gray)"/>
+
+  <!-- ===== 三间房 ===== -->
+  <rect x="552" y="200" width="380" height="88" rx="14" fill="#EFF5FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="742" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">301 房 · thr_5c2f8a01（旅游）</text>
+  <text x="742" y="256" text-anchor="middle" font-size="12" fill="#64748B">rooms/thr_5c2f8a01.jsonl —— 流水账逐行追加</text>
+  <text x="742" y="276" text-anchor="middle" font-size="13" fill="#64748B">想去哪里玩？→ 京都吧，秋天去</text>
+
+  <rect x="552" y="296" width="380" height="88" rx="14" fill="#FFF7EC" stroke="#F97316" stroke-width="2.5"/>
+  <text x="742" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">302 房 · thr_7d91b3e2（做饭）</text>
+  <text x="742" y="352" text-anchor="middle" font-size="12" fill="#9A3412">rooms/thr_7d91b3e2.jsonl —— 与 301 房互不可见</text>
+  <text x="742" y="372" text-anchor="middle" font-size="13" fill="#64748B">红烧肉怎么做？→ 先焯水，再炒糖色</text>
+
+  <rect x="552" y="392" width="380" height="88" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="742" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#475569">303 房 · thr_c4e05f77（新对话）</text>
+  <text x="742" y="448" text-anchor="middle" font-size="12" fill="#94A3B8">rooms/thr_c4e05f77.jsonl —— 空文件</text>
+  <text x="742" y="468" text-anchor="middle" font-size="13" fill="#94A3B8">空房 —— 等待第一条消息</text>
+
+  <!-- ===== 底部要点条 ===== -->
+  <rect x="170" y="494" width="860" height="42" rx="10" fill="#EEF4FB" stroke="#D6E2F3" stroke-width="2"/>
+  <text x="600" y="521" text-anchor="middle" font-size="15" fill="#334155">记忆属于房间，不属于模型 —— 登记簿记房号，行李按房落成流水账</text>
+</svg>
